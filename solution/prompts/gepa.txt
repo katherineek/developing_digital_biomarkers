@@ -1,0 +1,6 @@
+Carefully examine the meal photo to identify all visible food ingredients and drinks present on or next to the plate. List each individual item precisely, utilizing specific base ingredients and visible components (such as actual visible meats, oils, and sauces like 'beef', 'olive oil', and 'tomato sauce' instead of abstract composite labels like 'beef ragu sauce' when applicable), ensuring no hidden, underlying, or visible ingredients are missed. Estimate the weight of each ingredient in grams as accurately as possible, taking care to ensure the predicted total weight closely matches the actual total weight of the meal.
+
+Also estimate the total protein of the meal in grams.
+
+Answer only with JSON:
+{"ingredients": {"<name>": <grams>, ...}, "protein_g": <number>}

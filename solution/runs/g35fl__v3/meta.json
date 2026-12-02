@@ -1,0 +1,40 @@
+{
+ "invocations": [
+  {
+   "started_utc": "2026-12-02T12:07:49+00:00",
+   "finished_utc": "2026-12-02T12:08:11+00:00",
+   "seconds": 22.7,
+   "prompt": "v3",
+   "prompt_sha1": "6f0c9ac4d7b2",
+   "split": "heldout",
+   "n": 150,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 48,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 150,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 782466,
+    "completion_tokens": 92350,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.4656147999999998,
+    "api_calls": 598,
+    "retries": 0,
+    "cache_hits": 2,
+    "prompts": [
+     "v1",
+     "v2",
+     "v3",
+     "v4"
+    ]
+   }
+  }
+ ]
+}

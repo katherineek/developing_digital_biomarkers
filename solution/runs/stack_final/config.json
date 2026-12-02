@@ -1,0 +1,7 @@
+{
+ "K": 200,
+ "head": "ridge",
+ "thr": 0.4,
+ "fuse": true,
+ "jan_w": 0.5
+}

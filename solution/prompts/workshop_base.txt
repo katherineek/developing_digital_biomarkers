@@ -1,0 +1,4 @@
+List the food ingredients in the meal photo and estimate the weight of each in grams.
+
+Answer only with JSON:
+{"ingredients": {"<name>": <grams>, ...}, "protein_g": <number>}

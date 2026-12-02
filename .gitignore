@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# large files: data, images, model weights, archives
+*.jpg
+*.jpeg
+*.png
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.zip
+!solution/runs/stack_final/submission.zip
+
+# frozen features: only the small validation features are versioned
+# (training features ~120 MB+ ship with the workshop folder)
+*.npz
+!solution/cache/features/qwenfast_val.npz
+
+# class data must never leave the course environment
+class_data/

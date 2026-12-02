@@ -1,0 +1,178 @@
+{
+ "invocations": [
+  {
+   "started_utc": "2026-12-02T12:14:49+00:00",
+   "finished_utc": "2026-12-02T12:14:57+00:00",
+   "seconds": 7.9,
+   "prompt": "gepa",
+   "prompt_sha1": "5d3fc46957fc",
+   "split": "heldout",
+   "n": 150,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 48,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 150,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 351588,
+    "completion_tokens": 15125,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.1432889000000001,
+    "api_calls": 300,
+    "retries": 0,
+    "cache_hits": 0,
+    "prompts": [
+     "gepa",
+     "workshop_base"
+    ]
+   }
+  },
+  {
+   "started_utc": "2026-12-02T12:35:50+00:00",
+   "finished_utc": "2026-12-02T12:44:34+00:00",
+   "seconds": 523.9,
+   "prompt": "gepa",
+   "prompt_sha1": "5d3fc46957fc",
+   "split": "heldout",
+   "n": 583,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 64,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 582,
+   "errors": 1,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 1538198,
+    "completion_tokens": 70087,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.6366768999999995,
+    "api_calls": 1294,
+    "retries": 497,
+    "cache_hits": 453,
+    "prompts": [
+     "gepa",
+     "workshop_base",
+     "v1"
+    ]
+   }
+  },
+  {
+   "started_utc": "2026-12-02T12:44:35+00:00",
+   "finished_utc": "2026-12-02T12:56:15+00:00",
+   "seconds": 699.1,
+   "prompt": "gepa",
+   "prompt_sha1": "5d3fc46957fc",
+   "split": "fit",
+   "n": 2340,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 64,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 2340,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 8344911,
+    "completion_tokens": 376772,
+    "reasoning_tokens": 0,
+    "cost_usd": 3.4454032999999957,
+    "api_calls": 7020,
+    "retries": 116,
+    "cache_hits": 0,
+    "prompts": [
+     "gepa",
+     "workshop_base",
+     "v1"
+    ]
+   }
+  },
+  {
+   "started_utc": "2026-12-02T12:56:16+00:00",
+   "finished_utc": "2026-12-02T13:08:42+00:00",
+   "seconds": 745.5,
+   "prompt": "gepa",
+   "prompt_sha1": "5d3fc46957fc",
+   "split": "val",
+   "n": 974,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 64,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 974,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 3473564,
+    "completion_tokens": 156179,
+    "reasoning_tokens": 0,
+    "cost_usd": 1.432516699999996,
+    "api_calls": 2922,
+    "retries": 119,
+    "cache_hits": 0,
+    "prompts": [
+     "gepa",
+     "workshop_base",
+     "v1"
+    ]
+   }
+  },
+  {
+   "started_utc": "2026-12-02T13:08:53+00:00",
+   "finished_utc": "2026-12-02T13:08:58+00:00",
+   "seconds": 5.4,
+   "prompt": "gepa",
+   "prompt_sha1": "5d3fc46957fc",
+   "split": "heldout",
+   "n": 583,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 16,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 583,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 2434,
+    "completion_tokens": 100,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.0009802,
+    "api_calls": 2,
+    "retries": 0,
+    "cache_hits": 1747,
+    "prompts": [
+     "gepa",
+     "workshop_base",
+     "v1"
+    ]
+   }
+  }
+ ]
+}
