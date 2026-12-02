@@ -74,8 +74,20 @@ Sometimes the head isn't sure about an ingredient that Gemini clearly sees, or t
 - how many of the 3 Gemini prompts named it (0 to 3). Names are matched with the leaderboard's own rules,
   so "grilled chicken breast" counts as "chicken".
 
-It is a **logistic regression** (a simple yes/no model) shared by all 200 ingredients, with only 5 numbers to
-learn. In words: start from the head's confidence, push it up when Gemini agrees, push it down when no
+It is a **logistic regression** (a simple yes/no model) shared by all 200 ingredients:
+
+$$
+p^{\text{fused}} = \sigma\big(\beta_0 + \beta_1\,\ell + \beta_2\,c + \beta_3\,\ell c + \beta_4\,[c=0]\big)
+$$
+
+- $\ell$: the head's confidence (its probability, rewritten as log-odds so it can be any number)
+- $c$: how many of the 3 Gemini prompts named the ingredient (0 to 3)
+- $\ell c$: lets Gemini's vote count more or less depending on how sure the head is
+- $[c=0]$: 1 if no prompt named it, else 0 (an extra penalty for "Gemini saw nothing")
+- $\sigma$: squashes any number into a probability between 0 and 1
+- $\beta_0 \dots \beta_4$: the only 5 numbers the model learns
+
+In words: start from the head's confidence, push it up when Gemini agrees, push it down when no
 prompt mentions the item. Again, the ingredient is kept if the result is ≥ 0.40.
 
 ## 5. January weight correction (everyday photos)
@@ -95,7 +107,12 @@ $$
 Each Gemini ingredient keeps its share of the meal; only the total changes.
 
 ## 6. The protein model (Task 2)
-First, a simple **lookup**: for each ingredient, grams × protein per gram, added up over the meal.
+First, a simple **lookup**: for each ingredient, grams × protein per gram, added up over the meal:
+
+$$
+\text{protein}_{\text{lookup}} = \sum_{i \,\in\, \text{ingredients}} \text{grams}_i \times \text{protein per gram}(\text{name}_i)
+$$
+
 The "protein per gram" of a name (e.g. "chicken") is taken from the training labels themselves, so it uses
 the same nutrient database as the hidden answers. For names not seen in training it falls back to the USDA
 food database.
@@ -132,7 +149,16 @@ training meals we use **out-of-fold predictions**:
 
 **What the scores mean:**
 - **Ingredient F1** (higher is better, max 1): how well the predicted ingredient names match the true ones.
-  It punishes both missed ingredients and extra wrong ones.
+  It punishes both missed ingredients and extra wrong ones. For each meal:
+
+  $$
+  \text{precision} = \frac{\text{correct predicted}}{\text{all predicted}}, \qquad
+  \text{recall} = \frac{\text{correct predicted}}{\text{all true}}, \qquad
+  F1 = \frac{2 \cdot \text{precision} \cdot \text{recall}}{\text{precision} + \text{recall}}
+  $$
+
+  Precision: how many of our guesses were right. Recall: how many of the true ingredients we found.
+  The score is the average F1 over all meals.
 - **Group F1:** the same, but on food groups (e.g. "grains", "meat") instead of exact names.
 - **Weight error** (lower is better): how far off the grams are, in % of the true weight.
 - **Protein MAE** (lower is better): the average protein error in grams.
