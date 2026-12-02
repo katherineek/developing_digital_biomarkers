@@ -1,7 +1,35 @@
 {
- "K": 200,
- "head": "ridge",
- "thr": 0.4,
- "fuse": true,
- "jan_w": 0.5
+  "pipeline": "pipeline_v2_4backbone",
+  "backbones": [
+    "qwen(L05,L11,L17,L23,llm_L00_img)",
+    "dinov2-base(L03,L06,L09,L12)",
+    "siglip-b224(pooler,L09,L12)",
+    "convnext-b224(pooler,S3,S4)"
+  ],
+  "prompts": [
+    "gepa",
+    "workshop_base",
+    "v1"
+  ],
+  "protein_weights": {
+    "n5k": {
+      "hgb_j": 0.056,
+      "hgb_s": 0.242,
+      "q50_s": 0.285,
+      "kr_j": 0.016,
+      "kr_s": 0.368,
+      "mlp_l1": 0.033,
+      "hub_s": 0.0
+    },
+    "january": {
+      "hgb_j": 0.0,
+      "hgb_s": 0.0,
+      "q50_s": 0.671,
+      "kr_j": 0.0,
+      "kr_s": 0.0,
+      "mlp_l1": 0.005,
+      "hub_s": 0.324
+    }
+  },
+  "elapsed_s": 308.1
 }
