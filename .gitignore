@@ -28,3 +28,7 @@ __pycache__/
 
 # class data must never leave the course environment
 class_data/
+
+
+
+.DS_Store
