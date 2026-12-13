@@ -67,7 +67,7 @@ if HERE not in sys.path:
 if AUTO not in sys.path:
     sys.path.insert(0, AUTO)
 
-from common import HERE as SOL_HERE, RUNS, bench, source_of, validation_ids  # noqa: E402
+from common import CLASS_TEST, HERE as SOL_HERE, RUNS, bench, source_of, test_ids, validation_ids  # noqa: E402
 from cv_eval import eval_cv, get_fit_ids, get_heldout_ids, get_scorer, load_all_gemini, print_summary, score_predictions  # noqa: E402
 from fast_utils import (  # noqa: E402
     EigenKernelRidge,
@@ -1422,14 +1422,55 @@ def run_final(backbones="2b", use_gpu_mt=True, out_dir="stack_final"):
     print("  Wrote", zip_path, flush=True)
 
 
+def run_final_test(backbones="2b", use_gpu_mt=True, out_dir="stack_final_test"):
+    """Class test (09.12): train on ALL training meals, predict validation + 522 class-test photos
+    in one go, and fill class_test/validation_and_test_template.csv (keeps validation scores on
+    the leaderboard). Class-test photos go down the 'january' path (see common.source_of)."""
+    tag = f"pipeline_v3_{backbones}" + ("" if use_gpu_mt else "_nogpu")
+    val, tst = validation_ids(), test_ids()
+    print(f"=== FINAL + CLASS TEST ({tag}): train on all training meals -> {len(val)} val + {len(tst)} test ===", flush=True)
+    t0 = time.time()
+    b = bench()
+    pool = list(b.meals.index)
+    ing, prot = build(pool, val + tst, backbones=backbones, use_gpu_mt=use_gpu_mt, seed=0)
+    elapsed = time.time() - t0
+    print(f"  Finished fit+predict in {elapsed:.1f}s", flush=True)
+
+    d = os.path.join(RUNS, out_dir)
+    os.makedirs(d, exist_ok=True)
+    tpl = pd.read_csv(os.path.join(CLASS_TEST, "validation_and_test_template.csv"))
+    assert set(tpl.meal_id) == set(val) | set(tst), "template ids differ from val + test ids"
+    tpl["ingredients"] = [json.dumps(ing[m]) for m in tpl.meal_id]
+    tpl["protein_g"] = [prot[m] for m in tpl.meal_id]
+    tpl["carb_g"] = tpl["hei_fg"] = ""
+    csv_path = os.path.join(d, "predictions.csv")
+    zip_path = os.path.join(d, "submission.zip")
+    tpl.to_csv(csv_path, index=False)
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+        z.write(csv_path, "predictions.csv")
+    with open(os.path.join(d, "config.json"), "w", encoding="utf-8") as f:
+        json.dump({"pipeline": tag, "backbones": list(PRESETS[backbones]), "gpu_mt": use_gpu_mt,
+                   "device": "cuda" if torch.cuda.is_available() else "cpu", "prompts": list(PROMPTS),
+                   "test_path": "january", "protein_weights": build.last_weights,
+                   "elapsed_s": round(elapsed, 1)}, f, indent=2)
+    for src, sub in tpl.groupby("source"):
+        ms = [sum(json.loads(s).values()) for s in sub.ingredients]
+        ks = [len(json.loads(s)) for s in sub.ingredients]
+        print(f"  [{src:20s}] n={len(sub):4d} mass={np.mean(ms):6.1f}g items={np.mean(ks):.2f} "
+              f"protein={sub.protein_g.mean():5.1f}g", flush=True)
+    print("  Wrote", zip_path, flush=True)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", nargs="?", default="cv", choices=["cv", "heldout", "final"])
+    ap.add_argument("mode", nargs="?", default="cv", choices=["cv", "heldout", "final", "final_test"])
     ap.add_argument("--backbones", default="2b", choices=list(PRESETS.keys()))
     ap.add_argument("--no-gpu-mt", action="store_true")
-    ap.add_argument("--out-dir", default="stack_final")
+    ap.add_argument("--out-dir", default=None)
     a = ap.parse_args()
     if a.mode == "final":
-        run_final(backbones=a.backbones, use_gpu_mt=not a.no_gpu_mt, out_dir=a.out_dir)
+        run_final(backbones=a.backbones, use_gpu_mt=not a.no_gpu_mt, out_dir=a.out_dir or "stack_final")
+    elif a.mode == "final_test":
+        run_final_test(backbones=a.backbones, use_gpu_mt=not a.no_gpu_mt, out_dir=a.out_dir or "stack_final_test")
     else:
         {"cv": run_cv, "heldout": run_heldout}[a.mode](backbones=a.backbones, use_gpu_mt=not a.no_gpu_mt)

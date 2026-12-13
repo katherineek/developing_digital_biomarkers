@@ -1,0 +1,28 @@
+{
+  "pipeline": "pipeline_v3_2b",
+  "backbones": [
+    "Q",
+    "D518"
+  ],
+  "gpu_mt": true,
+  "device": "cpu",
+  "prompts": [
+    "gepa",
+    "workshop_base",
+    "v1"
+  ],
+  "test_path": "january",
+  "protein_weights": {
+    "n5k": {
+      "hgb_j": 0.23,
+      "q50_s": 0.473,
+      "kr_j": 0.297
+    },
+    "january": {
+      "hgb_j": 0.0,
+      "q50_s": 0.521,
+      "kr_j": 0.479
+    }
+  },
+  "elapsed_s": 950.1
+}

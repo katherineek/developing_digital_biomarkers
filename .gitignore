@@ -20,6 +20,8 @@ __pycache__/
 *.onnx
 *.zip
 !solution/runs/stack_final/submission.zip
+!solution/runs/stack_simple_test/submission.zip
+!solution/runs/stack_final_test/submission.zip
 
 # frozen features: only the small validation features are versioned
 # (training features ~120 MB+ ship with the workshop folder)

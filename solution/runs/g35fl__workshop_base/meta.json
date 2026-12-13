@@ -173,6 +173,41 @@
      "v1"
     ]
    }
+  },
+  {
+   "started_utc": "2026-12-09T13:36:20+00:00",
+   "finished_utc": "2026-12-09T13:39:32+00:00",
+   "seconds": 192.5,
+   "prompt": "workshop_base",
+   "prompt_sha1": "6437371c7c3c",
+   "split": "test",
+   "n": 522,
+   "seed": 0,
+   "max_new_tokens": 1500,
+   "workers": 48,
+   "model_id": "openrouter:google/gemini-3.5-flash-lite",
+   "openrouter_slug": "google/gemini-3.5-flash-lite",
+   "temperature": 0.0,
+   "reasoning_effort": "provider default (not set)",
+   "max_image_side_px": 1024,
+   "image_format": "JPEG q90",
+   "max_tokens_param": "max_new_tokens + 600",
+   "ok": 522,
+   "errors": 0,
+   "invocation_usage_all_prompts": {
+    "prompt_tokens": 1849599,
+    "completion_tokens": 72880,
+    "reasoning_tokens": 0,
+    "cost_usd": 0.737079699999999,
+    "api_calls": 1566,
+    "retries": 0,
+    "cache_hits": 0,
+    "prompts": [
+     "gepa",
+     "workshop_base",
+     "v1"
+    ]
+   }
   }
  ]
 }

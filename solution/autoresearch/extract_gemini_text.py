@@ -24,7 +24,7 @@ if SOL not in sys.path:
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 
-from common import HERE as SOL_HERE, bench, validation_ids  # noqa: E402
+from common import HERE as SOL_HERE, bench, test_ids, validation_ids  # noqa: E402
 from cv_eval import load_all_gemini  # noqa: E402
 from fast_utils import normalise  # noqa: E402
 
@@ -69,7 +69,7 @@ def main():
     torch.set_num_threads(2)
     t0 = time.time()
     b = bench()
-    ids = list(b.meals.index) + list(validation_ids())
+    ids = list(b.meals.index) + list(validation_ids()) + list(test_ids())
     gem = load_all_gemini()
     tok = AutoTokenizer.from_pretrained("sentence-transformers/all-MiniLM-L6-v2", local_files_only=True)
     mdl = AutoModel.from_pretrained("sentence-transformers/all-MiniLM-L6-v2", local_files_only=True).eval()

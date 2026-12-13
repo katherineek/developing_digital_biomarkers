@@ -37,7 +37,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="g35fl")
     ap.add_argument("--prompt", default="v1", help="one prompt or a comma-separated list")
-    ap.add_argument("--split", default="heldout", choices=["heldout", "fit", "val"])
+    ap.add_argument("--split", default="heldout", choices=["heldout", "fit", "val", "test"])
     ap.add_argument("--n", type=int, default=None, help="random subset of the split (fixed seed)")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--temperature", type=float, default=0.0)

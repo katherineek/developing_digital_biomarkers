@@ -215,6 +215,13 @@ def load_backbone_dict(name):
             z = np.load(vpath)
             vrows = {str(m): i for i, m in enumerate(z["ids"])}
             vdata = {k: z[k].astype(np.float32) for k in z.files if k != "ids"}
+        # Class-test photos (added 09.12): merged into the same lookup as validation.
+        tpath = os.path.join(SOL_HERE, "cache", "features", ("qwenvis" if name == "qwen" else name) + "_test.npz")
+        if os.path.exists(tpath) and vdata:
+            zt2 = np.load(tpath)
+            off = len(vrows)
+            vrows.update({str(m): off + i for i, m in enumerate(zt2["ids"])})
+            vdata = {k: np.vstack([v, zt2[k].astype(np.float32)]) for k, v in vdata.items() if k in zt2.files}
         _FEAT_CACHE[name] = (rows, tr, vrows, vdata)
     return _FEAT_CACHE[name]
 

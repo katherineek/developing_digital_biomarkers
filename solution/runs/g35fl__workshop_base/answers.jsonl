@@ -4628,3 +4628,525 @@
 {"meal_id": "TR-2894", "source": "january", "text": "```json\n{\"ingredients\": {\"udon noodles\": 200, \"cream sauce\": 150, \"avocado\": 40, \"tomato\": 30, \"ground meat\": 50, \"tortilla chip\": 15, \"cheese\": 10, \"cilantro\": 5}, \"protein_g\": 22}\n```", "error": null}
 {"meal_id": "TR-2913", "source": "january", "text": "```json\n{\"ingredients\": {\"mixed salad greens\": 50, \"tomato\": 40, \"green olives\": 15, \"radish\": 10, \"carrots\": 10, \"eggplant roll-up with filling\": 130}, \"protein_g\": 11}\n```", "error": null}
 {"meal_id": "TR-2918", "source": "n5k", "text": "```json\n{\"ingredients\": {\"lasagna\": 90, \"salad\": 60}, \"protein_g\": 14.5}\n```", "error": null}
+{"meal_id": "TEST-0004", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 80, \"protein powder\": 30, \"pear\": 50}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0005", "source": "january", "text": "```json\n{\"ingredients\": {\"Magerquark\": 186}, \"protein_g\": 22.3}\n```", "error": null}
+{"meal_id": "TEST-0013", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 118}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0002", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 196}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0008", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 180, \"chicken breast\": 150, \"zucchini\": 50, \"carrots\": 40, \"mushrooms\": 40}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0007", "source": "january", "text": "```json\n{\"ingredients\": {\"yellow rice\": 105, \"chicken\": 45, \"beef stew meat\": 40, \"sour cream\": 27}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0006", "source": "january", "text": "```json\n{\"ingredients\": {\"glazed salmon\": 180, \"cooked noodles\": 110, \"steamed broccoli\": 85, \"sliced carrots\": 90}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0011", "source": "january", "text": "```json\n{\"ingredients\": {\"granola\": 120, \"mango\": 77}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0001", "source": "january", "text": "```json\n{\"ingredients\": {\"chickpeas\": 283, \"grated beetroot\": 190}, \"protein_g\": 31.0}\n```", "error": null}
+{"meal_id": "TEST-0003", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 120, \"roasted butternut squash\": 70, \"pomegranate seeds\": 40, \"goat cheese\": 45, \"apples\": 40, \"lentils\": 20, \"walnuts\": 13}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0016", "source": "january", "text": "```json\n{\"ingredients\": {\"pumpkin seeds\": 25, \"rolled oats\": 25, \"hemp seeds\": 20, \"chia seeds\": 10}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0014", "source": "january", "text": "```json\n{\"ingredients\": {\"granola\": 65}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0010", "source": "january", "text": "```json\n{\"ingredients\": {\"butternut squash\": 150, \"sweet potato\": 100, \"onion\": 40, \"carrot\": 30, \"olive oil\": 10, \"vegetable broth\": 200}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0009", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 150, \"sweet potato\": 120, \"potatoes\": 100}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0015", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 50, \"melon\": 15, \"grape\": 5, \"blueberry\": 3}, \"protein_g\": 0.6}\n```", "error": null}
+{"meal_id": "TEST-0012", "source": "january", "text": "```json\n{\"ingredients\": {\"pizza crust (dough)\": 65, \"tomato sauce\": 30, \"cheese\": 25, \"mushrooms\": 12, \"zucchini\": 8, \"corn\": 4, \"bell pepper\": 3}, \"protein_g\": 13.5}\n```", "error": null}
+{"meal_id": "TEST-0017", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 196, \"cottage cheese\": 50}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0019", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 180, \"chicken breast\": 100, \"carrots\": 60, \"sauce/oil\": 14}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0020", "source": "january", "text": "```json\n{\"ingredients\": {\"flaxseeds\": 20, \"oats\": 20, \"cashew nuts\": 16}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0018", "source": "january", "text": "```json\n{\"ingredients\": {\"hard-boiled eggs\": 113}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0021", "source": "january", "text": "```json\n{\"ingredients\": {\"melon\": 30, \"blueberries\": 12, \"popcorn\": 4, \"almonds\": 10, \"raspberries\": 10, \"plate\": 15}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0022", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 37}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0023", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 180, \"milk\": 150, \"chia seeds\": 15, \"oats\": 40}, \"protein_g\": 12.5}\n```", "error": null}
+{"meal_id": "TEST-0025", "source": "january", "text": "```json\n{\"ingredients\": {\"croissant\": 102, \"orange marmalade\": 12}, \"protein_g\": 9.2}\n```", "error": null}
+{"meal_id": "TEST-0026", "source": "january", "text": "```json\n{\"ingredients\": {\"penne pasta\": 95, \"marinara sauce\": 80, \"fresh mozzarella cheese\": 40}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0024", "source": "january", "text": "```json\n{\"ingredients\": {\"frozen blueberries\": 80, \"banana\": 37}, \"protein_g\": 1.7}\n```", "error": null}
+{"meal_id": "TEST-0027", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 60, \"butter\": 20, \"jam\": 20, \"chocolate sprinkles\": 15}, \"protein_g\": 6.1}\n```", "error": null}
+{"meal_id": "TEST-0028", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 304, \"chicken breast\": 250, \"eggplant\": 250}, \"protein_g\": 62}\n```", "error": null}
+{"meal_id": "TEST-0029", "source": "january", "text": "```json\n{\"ingredients\": {\"almond butter powder\": 45}, \"protein_g\": 22.5}\n```", "error": null}
+{"meal_id": "TEST-0030", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 263}, \"protein_g\": 5.3}\n```", "error": null}
+{"meal_id": "TEST-0031", "source": "january", "text": "```json\n{\"ingredients\": {\"almonds\": 6}, \"protein_g\": 1.3}\n```", "error": null}
+{"meal_id": "TEST-0032", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 40, \"protein powder\": 15, \"cornmeal\": 12, \"chia seeds\": 4}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0033", "source": "january", "text": "```json\n{\"ingredients\": {\"penne pasta\": 150, \"ground beef\": 100, \"applesauce\": 80}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0034", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 256, \"mushroom\": 100}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0035", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 180, \"cooked chicken breast\": 85, \"carrots\": 95, \"zucchini\": 75, \"mushrooms\": 60, \"cooking oil\": 10}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0036", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"butter\": 10, \"mustard\": 15}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0037", "source": "january", "text": "```json\n{\"ingredients\": {\"mixed salad greens\": 50}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0038", "source": "january", "text": "```json\n{\"ingredients\": {\"yogurt\": 110, \"seeds and oats mix\": 45, \"peanut butter\": 10}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0039", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 100}, \"protein_g\": 0.3}\n```", "error": null}
+{"meal_id": "TEST-0041", "source": "january", "text": "```json\n{\"ingredients\": {\"walnut\": 5, \"cashew\": 15, \"oats\": 20, \"flax seed\": 10, \"hemp powder\": 15}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0040", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 59, \"fried egg\": 50}, \"protein_g\": 9.4}\n```", "error": null}
+{"meal_id": "TEST-0042", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 53, \"carrot\": 88, \"rutabaga\": 36}, \"protein_g\": 2.1}\n```", "error": null}
+{"meal_id": "TEST-0043", "source": "january", "text": "```json\n{\"ingredients\": {\"persimmon\": 320, \"chia seeds\": 8, \"hemp seeds\": 8}, \"protein_g\": 6.7}\n```", "error": null}
+{"meal_id": "TEST-0044", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 163}, \"protein_g\": 16}\n```", "error": null}
+{"meal_id": "TEST-0045", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"linguine\": 264,\n    \"broccoli\": 50\n  },\n  \"protein_g\": 13.5\n}\n```", "error": null}
+{"meal_id": "TEST-0046", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 40, \"yogurt\": 180}, \"protein_g\": 10.4}\n```", "error": null}
+{"meal_id": "TEST-0047", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 190, \"peanut butter\": 30, \"cinnamon\": 6}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0048", "source": "january", "text": "```json\n{\"ingredients\": {\"pumpkin\": 280, \"chia seeds\": 15, \"flax seeds\": 15, \"almond butter\": 22}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0049", "source": "january", "text": "```json\n{\"ingredients\": {\"blueberries\": 25, \"raspberries\": 10, \"dried mango\": 15, \"almonds\": 10}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0050", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"oats\": 40,\n    \"chia seeds\": 30,\n    \"pear\": 45,\n    \"protein powder\": 54\n  },\n  \"protein_g\": 66\n}\n```", "error": null}
+{"meal_id": "TEST-0051", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"yogurt\": 120,\n    \"pear\": 45,\n    \"oats\": 40,\n    \"chia seeds\": 30,\n    \"peanut butter\": 28\n  },\n  \"protein_g\": 31\n}\n```", "error": null}
+{"meal_id": "TEST-0052", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 150, \"eggs\": 60, \"spinach\": 30, \"feta cheese\": 20, \"zucchini\": 40}, \"protein_g\": 22}\n```", "error": null}
+{"meal_id": "TEST-0053", "source": "january", "text": "```json\n{\"ingredients\": {\"gnocchi\": 150, \"tempeh\": 60, \"red cabbage\": 80, \"sweet potato\": 70, \"broccoli\": 40, \"cooking oil\": 10}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0055", "source": "january", "text": "```json\n{\"ingredients\": {\"grapefruit\": 110, \"pita bread\": 80, \"cream cheese\": 59}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0056", "source": "january", "text": "```json\n{\"ingredients\": {\"rye bread\": 40, \"cheese\": 30, \"butter\": 10}, \"protein_g\": 12.0}\n```", "error": null}
+{"meal_id": "TEST-0054", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 59}, \"protein_g\": 7}\n```", "error": null}
+{"meal_id": "TEST-0057", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 32, \"lamb's lettuce\": 20}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0059", "source": "january", "text": "```json\n{\"ingredients\": {\"bean sprouts\": 200, \"cucumber\": 150, \"cabbage\": 119}, \"protein_g\": 7.5}\n```", "error": null}
+{"meal_id": "TEST-0058", "source": "january", "text": "```json\n{\"ingredients\": {\"tangerine\": 55, \"bread\": 115, \"cheese\": 63}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0060", "source": "january", "text": "```json\n{\"ingredients\": {\"mango\": 90, \"milk\": 120, \"granola\": 30}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0061", "source": "january", "text": "```json\n{\"ingredients\": {\"greek yogurt\": 250, \"blueberries\": 80, \"chia seeds\": 15, \"banana\": 50}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0062", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"butter\": 5}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0063", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked whole wheat penne pasta\": 219, \"cooked minced beef\": 80}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0064", "source": "january", "text": "```json\n{\"ingredients\": {\"beetroot\": 110, \"whole grain bread\": 70, \"cheese\": 40}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0065", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 53, \"oats\": 100, \"protein powder\": 30}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0066", "source": "january", "text": "```json\n{\"ingredients\": {\"protein powder\": 25, \"cornmeal\": 15, \"chia seeds\": 10, \"hemp seeds\": 10, \"flax seeds\": 4}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0067", "source": "january", "text": "```json\n{\"ingredients\": {\"Croissant\": 88}, \"protein_g\": 7.3}\n```", "error": null}
+{"meal_id": "TEST-0068", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 22, \"butter\": 10}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0069", "source": "january", "text": "```json\n{\"ingredients\": {\"penne pasta\": 233}, \"protein_g\": 30.3}\n```", "error": null}
+{"meal_id": "TEST-0070", "source": "january", "text": "```json\n{\"ingredients\": {\"roasted chestnuts\": 150}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0071", "source": "january", "text": "```json\n{\"ingredients\": {\"frozen blueberries\": 80}, \"protein_g\": 0.9}\n```", "error": null}
+{"meal_id": "TEST-0072", "source": "january", "text": "```json\n{\"ingredients\": {\"cracked wheat\": 5}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0073", "source": "january", "text": "```json\n{\"ingredients\": {\"oatmeal\": 120, \"yogurt\": 120, \"mixed nuts\": 40, \"apple\": 40}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0074", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 70, \"avocado\": 60, \"cottage cheese\": 60}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0075", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 71}, \"protein_g\": 6.4}\n```", "error": null}
+{"meal_id": "TEST-0076", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 100, \"apple\": 40, \"peanut butter\": 30, \"protein powder\": 20}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0077", "source": "january", "text": "```json\n{\"ingredients\": {\"white bread\": 56}, \"protein_g\": 5.0}\n```", "error": null}
+{"meal_id": "TEST-0078", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 142}, \"protein_g\": 2.0}\n```", "error": null}
+{"meal_id": "TEST-0079", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 120, \"butternut squash\": 80, \"avocado\": 65, \"feta cheese\": 35, \"pomegranate seeds\": 25, \"apple\": 30, \"lentils\": 25, \"pecans\": 12}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0081", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked penne pasta\": 177}, \"protein_g\": 9.9}\n```", "error": null}
+{"meal_id": "TEST-0080", "source": "january", "text": "```json\n{\"ingredients\": {\"whey protein powder\": 33, \"polenta\": 20, \"chia seeds\": 10}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0082", "source": "january", "text": "```json\n{\"ingredients\": {\"Carrots\": 130, \"Apple\": 75, \"Tahini dressing\": 38}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0083", "source": "january", "text": "```json\n{\"ingredients\": {\"seeded bread\": 116}, \"protein_g\": 9.3}\n```", "error": null}
+{"meal_id": "TEST-0085", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 85, \"avocado\": 60, \"mozzarella\": 80}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0086", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 90, \"butter\": 30}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0087", "source": "january", "text": "```json\n{\"ingredients\": {\"porridge\": 217, \"yogurt\": 70, \"nuts\": 30, \"apple\": 20}, \"protein_g\": 16}\n```", "error": null}
+{"meal_id": "TEST-0084", "source": "january", "text": "```json\n{\"ingredients\": {\"chickpeas\": 284, \"shredded beetroot\": 150, \"yogurt\": 150}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0088", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 160, \"chicken breast\": 140, \"zucchini\": 60, \"carrots\": 80, \"mushrooms\": 50}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0090", "source": "january", "text": "```json\n{\"ingredients\": {\"ketchup\": 14, \"mayonnaise\": 15}, \"protein_g\": 0}\n```", "error": null}
+{"meal_id": "TEST-0089", "source": "january", "text": "```json\n{\"ingredients\": {\"quinoa\": 120, \"tofu\": 80, \"sweet corn\": 50, \"mung bean sprouts\": 40, \"cucumber\": 50, \"dressing\": 15}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0091", "source": "january", "text": "```json\n{\"ingredients\": {\"penne pasta\": 150, \"tomato sauce\": 80, \"cottage cheese\": 40}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0093", "source": "january", "text": "```json\n{\"ingredients\": {\"butternut squash\": 50}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0094", "source": "january", "text": "```json\n{\"ingredients\": {\"tortilla\": 55, \"minced meat filling\": 65, \"zucchini\": 50, \"bell pepper\": 35, \"oil and spices\": 15}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0092", "source": "january", "text": "```json\n{\"ingredients\": {\"whey protein powder\": 75}, \"protein_g\": 60}\n```", "error": null}
+{"meal_id": "TEST-0095", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 31, \"milk\": 95, \"granola\": 58}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0096", "source": "january", "text": "```json\n{\"ingredients\": {\"crispbread\": 30, \"cream cheese\": 30, \"peanut butter\": 17}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0097", "source": "january", "text": "```json\n{\"ingredients\": {\"flatbread\": 90, \"hummus\": 40}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0098", "source": "january", "text": "```json\n{\"ingredients\": {\"radiatori pasta\": 251, \"marinara tomato sauce\": 100}, \"protein_g\": 16.5}\n```", "error": null}
+{"meal_id": "TEST-0099", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 95, \"cream cheese\": 40}, \"protein_g\": 11.5}\n```", "error": null}
+{"meal_id": "TEST-0100", "source": "january", "text": "```json\n{\"ingredients\": {\"pork sausage\": 107}, \"protein_g\": 13.9}\n```", "error": null}
+{"meal_id": "TEST-0101", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 120, \"chicken breast\": 95, \"potato\": 20, \"cherry tomato\": 13}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0102", "source": "january", "text": "```json\n{\"ingredients\": {\"pork quesadilla\": 185, \"zucchini and bell pepper stir-fry\": 120, \"tzatziki sauce\": 85, \"pomegranate arils\": 15}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0103", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"chicken or turkey ham\": 35}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0104", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 250, \"tofu\": 80, \"zucchini\": 20}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0105", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"oats\": 25,\n    \"flaxseeds\": 15,\n    \"cashews\": 10,\n    \"cinnamon\": 5\n  },\n  \"protein_g\": 6.8\n}\n```", "error": null}
+{"meal_id": "TEST-0106", "source": "january", "text": "```json\n{\"ingredients\": {\"chicken nuggets\": 128, \"ketchup\": 10, \"mayonnaise\": 20}, \"protein_g\": 24.3}\n```", "error": null}
+{"meal_id": "TEST-0108", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 80, \"lentils\": 50, \"nuts\": 33}, \"protein_g\": 21}\n```", "error": null}
+{"meal_id": "TEST-0107", "source": "january", "text": "```json\n{\"ingredients\": {\"yellow split pea soup\": 487, \"roasted brussels sprouts\": 70, \"minced pork\": 30}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0109", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 98}, \"protein_g\": 1.6}\n```", "error": null}
+{"meal_id": "TEST-0110", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"butter\": 10, \"whole grain mustard\": 15}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0111", "source": "january", "text": "```json\n{\"ingredients\": {\"cucumber\": 120, \"bell pepper\": 80, \"tomato\": 90, \"olive oil\": 10}, \"protein_g\": 3.0}\n```", "error": null}
+{"meal_id": "TEST-0113", "source": "january", "text": "```json\n{\"ingredients\": {\"cocoa powder\": 15, \"heavy whipping cream\": 100, \"sugar\": 30}, \"protein_g\": 3.0}\n```", "error": null}
+{"meal_id": "TEST-0112", "source": "january", "text": "```json\n{\"ingredients\": {\"pitta bread\": 90, \"fried eggs\": 118, \"prosciutto\": 50}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0114", "source": "january", "text": "```json\n{\"ingredients\": {\"croissant\": 70, \"pear\": 160, \"jam\": 25}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0115", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 128}, \"protein_g\": 3.0}\n```", "error": null}
+{"meal_id": "TEST-0116", "source": "january", "text": "```json\n{\"ingredients\": {\"Fried eggs\": 104, \"Sourdough bread\": 44}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0117", "source": "january", "text": "```json\n{\"ingredients\": {\"soup\": 186}, \"protein_g\": 3.7}\n```", "error": null}
+{"meal_id": "TEST-0118", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked spaghetti\": 268}, \"protein_g\": 13.4}\n```", "error": null}
+{"meal_id": "TEST-0119", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 150, \"cheese\": 55, \"ham\": 30}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0121", "source": "january", "text": "```json\n{\"ingredients\": {\"ketchup\": 12, \"mayonnaise\": 11}, \"protein_g\": 0}\n```", "error": null}
+{"meal_id": "TEST-0122", "source": "january", "text": "```json\n{\"ingredients\": {\"avocado\": 138}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0123", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 50, \"hemp seeds\": 15, \"protein powder\": 35, \"pear\": 62}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0124", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 234}, \"protein_g\": 1.3}\n```", "error": null}
+{"meal_id": "TEST-0120", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"bread\": 60,\n    \"butter\": 15,\n    \"cheese\": 45,\n    \"mandarin orange\": 70\n  },\n  \"protein_g\": 18\n}\n```", "error": null}
+{"meal_id": "TEST-0125", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"lentils\": 200,\n    \"butternut squash\": 60,\n    \"feta cheese\": 40,\n    \"olive oil\": 10\n  },\n  \"protein_g\": 25.5\n}\n```", "error": null}
+{"meal_id": "TEST-0126", "source": "january", "text": "```json\n{\"ingredients\": {\"grapefruit\": 150, \"pita bread\": 80, \"egg\": 100, \"parsley\": 5}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0129", "source": "january", "text": "```json\n{\"ingredients\": {\"beef chunks\": 58}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0128", "source": "january", "text": "```json\n{\"ingredients\": {\"lettuce\": 100, \"tomatoes\": 60, \"olives\": 30, \"sausage\": 75}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0127", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 160, \"grated beets\": 310, \"hummus\": 50, \"chickpeas\": 30, \"parsley and arugula\": 35}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0130", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 40, \"cantaloupe\": 45, \"blueberries\": 20, \"raspberries\": 15, \"almonds\": 10, \"popcorn\": 5}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0131", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 25, \"pumpkin seeds\": 25, \"chia seeds\": 10, \"hemp seeds\": 15, \"peanut butter\": 12}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0132", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 40}, \"protein_g\": 3.6}\n```", "error": null}
+{"meal_id": "TEST-0133", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 59}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0134", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 116, \"corn\": 100}, \"protein_g\": 5.0}\n```", "error": null}
+{"meal_id": "TEST-0135", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"rolled oats\": 45,\n    \"chia seeds\": 11,\n    \"flax seeds\": 10\n  },\n  \"protein_g\": 11\n}\n```", "error": null}
+{"meal_id": "TEST-0136", "source": "january", "text": "```json\n{\"ingredients\": {\"flammkuchen with bacon and cheese\": 133}, \"protein_g\": 13.0}\n```", "error": null}
+{"meal_id": "TEST-0137", "source": "january", "text": "```json\n{\"ingredients\": {\"spinach\": 35, \"sweet potato fries\": 55, \"chicken nuggets\": 90, \"ketchup and mayonnaise\": 54}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0138", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 93}, \"protein_g\": 7.5}\n```", "error": null}
+{"meal_id": "TEST-0139", "source": "january", "text": "```json\n{\"ingredients\": {\"Rice (cooked)\": 150, \"Chicken leg quarter\": 112}, \"protein_g\": 36.3}\n```", "error": null}
+{"meal_id": "TEST-0140", "source": "january", "text": "```json\n{\"ingredients\": {\"rye crispbread\": 30, \"hummus\": 34}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0141", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 192}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0142", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked spaghetti\": 190, \"oil or light sauce\": 20}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0143", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 60, \"butter\": 15, \"raspberry jam\": 30}, \"protein_g\": 6.0}\n```", "error": null}
+{"meal_id": "TEST-0144", "source": "january", "text": "```json\n{\"ingredients\": {\"granola\": 57, \"milk\": 100}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0145", "source": "january", "text": "```json\n{\"ingredients\": {\"crème dessert\": 125}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0146", "source": "january", "text": "```json\n{\"ingredients\": {\"puff pastry\": 48, \"sugar\": 20}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0147", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 160, \"tomato sauce\": 70, \"grated parmesan cheese\": 19}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0148", "source": "january", "text": "```json\n{\"ingredients\": {\"plum\": 79}, \"protein_g\": 0.6}\n```", "error": null}
+{"meal_id": "TEST-0149", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 24}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0150", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 101}, \"protein_g\": 1.1}\n```", "error": null}
+{"meal_id": "TEST-0152", "source": "january", "text": "```json\n{\"ingredients\": {\"macaroni\": 132}, \"protein_g\": 17.2}\n```", "error": null}
+{"meal_id": "TEST-0153", "source": "january", "text": "```json\n{\"ingredients\": {\"Fried egg\": 97}, \"protein_g\": 12.5}\n```", "error": null}
+{"meal_id": "TEST-0154", "source": "january", "text": "```json\n{\"ingredients\": {\"lamb's lettuce\": 50, \"apple\": 80, \"orange\": 90}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0151", "source": "january", "text": "```json\n{\"ingredients\": {\"green beans\": 81, \"french fries\": 70}, \"protein_g\": 3.7}\n```", "error": null}
+{"meal_id": "TEST-0156", "source": "january", "text": "```json\n{\"ingredients\": {\"yogurt or vanilla ice cream\": 150, \"banana\": 60, \"muesli or oat cereal mix\": 45}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0157", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 90, \"yogurt\": 120, \"honey\": 10}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0158", "source": "january", "text": "```json\n{\"ingredients\": {\"pita bread\": 139}, \"protein_g\": 12.5}\n```", "error": null}
+{"meal_id": "TEST-0159", "source": "january", "text": "```json\n{\"ingredients\": {\"yogurt\": 150, \"oats\": 40, \"blueberries\": 45, \"banana\": 40}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0155", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 160, \"chicken breast\": 140, \"carrots\": 60, \"radicchio and cabbage salad\": 70}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0160", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 30, \"cream cheese\": 6}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0161", "source": "january", "text": "```json\n{\"ingredients\": {\"pita bread\": 130, \"ham\": 55}, \"protein_g\": 30}\n```", "error": null}
+{"meal_id": "TEST-0162", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked elbow macaroni\": 198, \"cooked ground beef\": 85}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0163", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 150, \"beef\": 60, \"cheese\": 15}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0164", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 200}, \"protein_g\": 3.2}\n```", "error": null}
+{"meal_id": "TEST-0165", "source": "january", "text": "```json\n{\"ingredients\": {\"ravioli\": 184, \"mushroom\": 65}, \"protein_g\": 10}\n```", "error": null}
+{"meal_id": "TEST-0166", "source": "january", "text": "```json\n{\"ingredients\": {\"brussels sprouts\": 103}, \"protein_g\": 3.5}\n```", "error": null}
+{"meal_id": "TEST-0167", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 29}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0168", "source": "january", "text": "```json\n{\"ingredients\": {\"oat flakes\": 62}, \"protein_g\": 8.1}\n```", "error": null}
+{"meal_id": "TEST-0169", "source": "january", "text": "```json\n{\"ingredients\": {\"mixed greens\": 100, \"bell pepper\": 30, \"olives\": 30, \"dressing/oil\": 6}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0170", "source": "january", "text": "```json\n{\"ingredients\": {\"radiatori pasta\": 208}, \"protein_g\": 12.5}\n```", "error": null}
+{"meal_id": "TEST-0172", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 140, \"bacon\": 42}, \"protein_g\": 12}\n```", "error": null}
+{"meal_id": "TEST-0171", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"red lentil soup\": 291,\n    \"rye bread\": 100\n  },\n  \"protein_g\": 24\n}\n```", "error": null}
+{"meal_id": "TEST-0173", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked beef cubes\": 171}, \"protein_g\": 44}\n```", "error": null}
+{"meal_id": "TEST-0174", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked pearl barley\": 128}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0175", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 65, \"apple crumble\": 30, \"apple sauce\": 40, \"dark chocolate\": 15}, \"protein_g\": 3.5}\n```", "error": null}
+{"meal_id": "TEST-0176", "source": "january", "text": "```json\n{\"ingredients\": {\"persimmon\": 328}, \"protein_g\": 1.9}\n```", "error": null}
+{"meal_id": "TEST-0177", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 25, \"cream cheese\": 16}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0178", "source": "january", "text": "```json\n{\"ingredients\": {\"whole wheat bread\": 60, \"ham\": 40, \"cheese\": 20}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0179", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"Macaroni pasta (cooked)\": 200,\n    \"Carrots (cooked)\": 80,\n    \"Broth/Water\": 34\n  },\n  \"protein_g\": 6.8\n}\n```", "error": null}
+{"meal_id": "TEST-0181", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 30, \"vanilla ice cream\": 183}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0182", "source": "january", "text": "```json\n{\"ingredients\": {\"Fried egg\": 50, \"Sourdough bread\": 55, \"Chorizo\": 14}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0184", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 48, \"butter\": 10}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0183", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 150, \"chicken\": 100, \"carrots\": 40, \"zucchini\": 40, \"mushrooms\": 40}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0185", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 173, \"cottage cheese\": 60}, \"protein_g\": 10}\n```", "error": null}
+{"meal_id": "TEST-0180", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 180, \"Pear\": 90, \"Peanut butter\": 20, \"Pumpkin seeds\": 10, \"Sunflower seeds\": 5, \"Cinnamon\": 2}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0186", "source": "january", "text": "```json\n{\"ingredients\": {\"noodles\": 66, \"broccoli\": 140}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0187", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 265}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0188", "source": "january", "text": "```json\n{\"ingredients\": {\"pretzel croissant\": 63}, \"protein_g\": 5.0}\n```", "error": null}
+{"meal_id": "TEST-0189", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 100, \"mango\": 80, \"brown rice\": 170, \"pickled ginger\": 36}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0190", "source": "january", "text": "```json\n{\"ingredients\": {\"flaxseeds (ground)\": 15, \"oats\": 25, \"nuts\": 15}, \"protein_g\": 8.0}\n```", "error": null}
+{"meal_id": "TEST-0192", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 100, \"cucumber\": 24, \"carrots\": 30}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0193", "source": "january", "text": "```json\n{\"ingredients\": {\"noodles\": 205, \"broth/sauce\": 69}, \"protein_g\": 9.3}\n```", "error": null}
+{"meal_id": "TEST-0191", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 120, \"pomegranate seeds\": 70, \"roasted squash\": 70, \"apple\": 40, \"nuts\": 25}, \"protein_g\": 8}\n```", "error": null}
+{"meal_id": "TEST-0194", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 170, \"chicken\": 110, \"carrots\": 60, \"cucumbers\": 80}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0196", "source": "january", "text": "```json\n{\"ingredients\": {\"cocoa powder\": 10.0, \"chia seeds\": 15.0, \"oats\": 40.0, \"milk\": 250.0}, \"protein_g\": 18.5}\n```", "error": null}
+{"meal_id": "TEST-0195", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 258}, \"protein_g\": 6}\n```", "error": null}
+{"meal_id": "TEST-0197", "source": "january", "text": "```json\n{\"ingredients\": {\"cucumber\": 92, \"mixed salad leaves\": 70}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0198", "source": "january", "text": "```json\n{\"ingredients\": {\"chicken\": 210, \"zucchini\": 150, \"bulgur\": 130}, \"protein_g\": 62}\n```", "error": null}
+{"meal_id": "TEST-0199", "source": "january", "text": "```json\n{\"ingredients\": {\"ravioli\": 160, \"parmesan cheese\": 10}, \"protein_g\": 22}\n```", "error": null}
+{"meal_id": "TEST-0200", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 101, \"cucumber\": 25}, \"protein_g\": 3.0}\n```", "error": null}
+{"meal_id": "TEST-0202", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 87, \"yogurt\": 250}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0203", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 60, \"butter\": 15, \"raspberry jam\": 40}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0204", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"bread\": 90,\n    \"cheese\": 30,\n    \"sausage\": 45,\n    \"mandarin\": 40\n  },\n  \"protein_g\": 24\n}\n```", "error": null}
+{"meal_id": "TEST-0205", "source": "january", "text": "```json\n{\"ingredients\": {\"pear\": 40, \"oats\": 50, \"flaxseeds\": 40, \"protein powder\": 34}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0206", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta fettuccine\": 200, \"chicken breast\": 70, \"mushrooms\": 40, \"parmesan cheese\": 30}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0201", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"pizza dough\": 75,\n    \"tomato sauce\": 30,\n    \"mozzarella cheese\": 25,\n    \"eggplant\": 35,\n    \"ham\": 15,\n    \"onions\": 10,\n    \"olives\": 10\n  },\n  \"protein_g\": 20\n}\n```", "error": null}
+{"meal_id": "TEST-0208", "source": "january", "text": "```json\n{\"ingredients\": {\"Brown bread\": 60, \"Cream cheese\": 30, \"Smoked tofu\": 150, \"Parsley\": 2}, \"protein_g\": 30}\n```", "error": null}
+{"meal_id": "TEST-0209", "source": "january", "text": "```json\n{\"ingredients\": {\"grated beetroot salad\": 150, \"multigrain bread\": 120, \"tofu or tempeh patty\": 60, \"spread (mayo/hummus)\": 20, \"leafy greens/herbs\": 10}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0210", "source": "january", "text": "```json\n{\"ingredients\": {\"persimmon\": 250, \"tahini\": 24, \"chia seeds\": 15, \"hemp seeds\": 30, \"peanut butter\": 30}, \"protein_g\": 21.0}\n```", "error": null}
+{"meal_id": "TEST-0207", "source": "january", "text": "```json\n{\"ingredients\": {\"arborio rice\": 180, \"mushroom\": 50, \"kale\": 10, \"vegetable broth\": 30, \"butter\": 10, \"parmesan cheese\": 8}, \"protein_g\": 9.2}\n```", "error": null}
+{"meal_id": "TEST-0211", "source": "january", "text": "```json\n{\"ingredients\": {\"pita bread\": 120, \"prosciutto\": 50}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0213", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 80, \"granola\": 50, \"milk\": 200}, \"protein_g\": 9.0}\n```", "error": null}
+{"meal_id": "TEST-0215", "source": "january", "text": "```json\n{\"ingredients\": {\"lamb's lettuce\": 57, \"cherry tomatoes\": 30}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0212", "source": "january", "text": "```json\n{\"ingredients\": {\"lentils\": 150, \"cucumber\": 120, \"iceberg lettuce\": 80, \"sweet corn\": 69}, \"protein_g\": 18.0}\n```", "error": null}
+{"meal_id": "TEST-0216", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 137, \"feta cheese\": 35}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0217", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 45, \"ground flaxseed\": 30}, \"protein_g\": 10}\n```", "error": null}
+{"meal_id": "TEST-0218", "source": "january", "text": "```json\n{\"ingredients\": {\"pita bread\": 132}, \"protein_g\": 11.9}\n```", "error": null}
+{"meal_id": "TEST-0214", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 45, \"dried mango\": 15, \"almonds\": 15, \"raspberries\": 10}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0219", "source": "january", "text": "```json\n{\"ingredients\": {\"brown rice\": 140, \"salmon\": 80, \"mango\": 60, \"edamame\": 80, \"seaweed salad\": 60, \"pickled ginger\": 40}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0220", "source": "january", "text": "```json\n{\"ingredients\": {\"roasted chicken breast\": 160, \"sautéed zucchini\": 130, \"red bell pepper\": 20}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0221", "source": "january", "text": "```json\n{\"ingredients\": {\"egg noodles\": 120, \"tofu\": 80, \"chickpeas\": 70, \"gravy sauce\": 50}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0223", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked chicken breast\": 150, \"lamb's lettuce\": 50, \"cherry tomatoes\": 60, \"cucumber\": 40}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0224", "source": "january", "text": "```json\n{\"ingredients\": {\"zucchini\": 90, \"red bell pepper\": 59}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0225", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 110, \"quinoa\": 240, \"sweet corn\": 120, \"bean sprouts\": 200, \"cucumber\": 150, \"lettuce\": 50}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0226", "source": "january", "text": "```json\n{\"ingredients\": {\"ravioli\": 180, \"cremini mushrooms\": 90, \"chestnuts\": 40}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0227", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 87}, \"protein_g\": 8}\n```", "error": null}
+{"meal_id": "TEST-0222", "source": "january", "text": "```json\n{\"ingredients\": {\"spinach and ricotta tortellini\": 232, \"parmesan cheese\": 20}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0228", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 32, \"cheese\": 45}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0229", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 210, \"cucumber\": 144}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0230", "source": "january", "text": "```json\n{\"ingredients\": {\"Chicken\": 50, \"Beef stew\": 65}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0231", "source": "january", "text": "```json\n{\"ingredients\": {\"ground beef\": 150, \"potatoes\": 200, \"eggplant\": 50}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0232", "source": "january", "text": "```json\n{\"ingredients\": {\"bread roll\": 114}, \"protein_g\": 10.3}\n```", "error": null}
+{"meal_id": "TEST-0233", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 25, \"flaxseed\": 19}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0234", "source": "january", "text": "```json\n{\"ingredients\": {\"pear\": 48, \"flour\": 100}, \"protein_g\": 11}\n```", "error": null}
+{"meal_id": "TEST-0235", "source": "january", "text": "```json\n{\"ingredients\": {\"pomegranate arils\": 41}, \"protein_g\": 0.7}\n```", "error": null}
+{"meal_id": "TEST-0236", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato fries\": 55, \"chicken nuggets\": 115, \"ketchup\": 15, \"mayonnaise\": 30}, \"protein_g\": 22}\n```", "error": null}
+{"meal_id": "TEST-0237", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 45, \"chia seeds\": 15, \"protein powder\": 5}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0238", "source": "january", "text": "```json\n{\"ingredients\": {\"soup\": 222, \"bread\": 40}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0239", "source": "january", "text": "```json\n{\"ingredients\": {\"ketchup\": 13}, \"protein_g\": 0.2}\n```", "error": null}
+{"meal_id": "TEST-0240", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked penne pasta\": 170}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0241", "source": "january", "text": "```json\n{\"ingredients\": {\"white cabbage\": 180, \"potatoes\": 80, \"carrots\": 40, \"vegetable oil\": 10, \"vegetable broth\": 100, \"soy protein chunks\": 30, \"mashed potatoes\": 120}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0243", "source": "january", "text": "```json\n{\"ingredients\": {\"broccoli\": 70, \"carrots\": 50}, \"protein_g\": 3.7}\n```", "error": null}
+{"meal_id": "TEST-0244", "source": "january", "text": "```json\n{\"ingredients\": {\"chocolate granola\": 104, \"strawberry milk\": 80}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0245", "source": "january", "text": "```json\n{\"ingredients\": {\"apple crumble\": 22, \"apple sauce\": 22}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0242", "source": "january", "text": "```json\n{\"ingredients\": {\"mayonnaise\": 60, \"dill pickle\": 40, \"whole grain mustard\": 20}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0246", "source": "january", "text": "```json\n{\"ingredients\": {\"almonds\": 14, \"dried mango\": 14}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0247", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 42, \"cheese\": 48, \"tangerine\": 54}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0248", "source": "january", "text": "```json\n{\"ingredients\": {\"melon\": 25, \"almonds\": 14, \"raspberries\": 17}, \"protein_g\": 3.7}\n```", "error": null}
+{"meal_id": "TEST-0249", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"cream cheese\": 20, \"whole grain mustard\": 15}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0250", "source": "january", "text": "```json\n{\"ingredients\": {\"fettuccine pasta\": 150, \"beef strips\": 80, \"broccoli\": 60}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0251", "source": "january", "text": "```json\n{\"ingredients\": {\"multigrain bread\": 70, \"cream cheese\": 30, \"tofu slice\": 25, \"parsley\": 2, \"fried egg\": 62}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0252", "source": "january", "text": "```json\n{\"ingredients\": {\"pretzel\": 65, \"chicken breast ham\": 45, \"babybel cheese\": 25}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0253", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 160, \"broccoli\": 80, \"sauce\": 60, \"microgreens\": 15}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0254", "source": "january", "text": "```json\n{\"ingredients\": {\"chickpeas\": 243}, \"protein_g\": 21.1}\n```", "error": null}
+{"meal_id": "TEST-0255", "source": "january", "text": "```json\n{\"ingredients\": {\"pretzel croissant\": 57, \"chorizo\": 15}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0256", "source": "january", "text": "```json\n{\"ingredients\": {\"red lentils\": 75, \"kidney beans\": 50, \"corn\": 30, \"sweet potato\": 50, \"crushed tomatoes\": 80, \"onion\": 30, \"olive oil\": 5, \"sour cream\": 40, \"dill\": 2}, \"protein_g\": 22.5}\n```", "error": null}
+{"meal_id": "TEST-0257", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 192, \"peanut butter\": 30}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0259", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 92}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0260", "source": "january", "text": "```json\n{\"ingredients\": {\"soup\": 173}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0261", "source": "january", "text": "```json\n{\"ingredients\": {\"flammenkuchen\": 86}, \"protein_g\": 8.0}\n```", "error": null}
+{"meal_id": "TEST-0258", "source": "january", "text": "```json\n{\"ingredients\": {\"oatmeal porridge\": 180, \"plain yogurt\": 60, \"walnuts\": 15, \"almonds\": 10, \"apple\": 30}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0262", "source": "january", "text": "```json\n{\"ingredients\": {\"powerbar 30% protein+ chocolate flavour\": 55}, \"protein_g\": 16.5}\n```", "error": null}
+{"meal_id": "TEST-0263", "source": "january", "text": "```json\n{\"ingredients\": {\"protein powder\": 46}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0264", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 120, \"Muesli\": 50}, \"protein_g\": 18.0}\n```", "error": null}
+{"meal_id": "TEST-0266", "source": "january", "text": "```json\n{\"ingredients\": {\"melon\": 37, \"almonds\": 6}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0265", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"butter\": 26, \"marmalade\": 15}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0267", "source": "january", "text": "```json\n{\"ingredients\": {\"almonds\": 30}, \"protein_g\": 6.3}\n```", "error": null}
+{"meal_id": "TEST-0268", "source": "january", "text": "```json\n{\"ingredients\": {\"rice noodles, cooked\": 204}, \"protein_g\": 3.5}\n```", "error": null}
+{"meal_id": "TEST-0269", "source": "january", "text": "```json\n{\"ingredients\": {\"tomatoes\": 160, \"cucumber\": 110, \"carrots\": 45, \"salad greens\": 40}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0271", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 100, \"pumpkin\": 100, \"apple\": 60, \"lentils\": 15, \"walnuts\": 10}, \"protein_g\": 11}\n```", "error": null}
+{"meal_id": "TEST-0272", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 90, \"orzo pasta with mushrooms and vegetables\": 126}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0270", "source": "january", "text": "```json\n{\"ingredients\": {\"arugula\": 35}, \"protein_g\": 0.9}\n```", "error": null}
+{"meal_id": "TEST-0273", "source": "january", "text": "```json\n{\"ingredients\": {\"Mandarin orange\": 54, \"White bread\": 145}, \"protein_g\": 12.3}\n```", "error": null}
+{"meal_id": "TEST-0274", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 150, \"rice\": 120, \"cabbage\": 80, \"carrots\": 40, \"bell pepper\": 30, \"curry sauce\": 150}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0277", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 119}, \"protein_g\": 20.1}\n```", "error": null}
+{"meal_id": "TEST-0276", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 150, \"tomato sauce\": 110, \"zucchini\": 40, \"mushrooms\": 11}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0275", "source": "january", "text": "```json\n{\"ingredients\": {\"granola\": 100}, \"protein_g\": 10}\n```", "error": null}
+{"meal_id": "TEST-0278", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 25, \"ground flaxseed\": 15, \"cashews\": 10, \"cinnamon\": 6}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0280", "source": "january", "text": "```json\n{\"ingredients\": {\"tomatoes\": 120, \"cucumbers\": 80, \"carrots\": 40, \"seeds and spices\": 30, \"dressing/oil\": 15}, \"protein_g\": 8}\n```", "error": null}
+{"meal_id": "TEST-0279", "source": "january", "text": "```json\n{\"ingredients\": {\"grated carrots\": 110, \"grated apple\": 60, \"creamy dressing\": 57}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0281", "source": "january", "text": "```json\n{\"ingredients\": {\"mango\": 55, \"blueberries\": 45}, \"protein_g\": 0.9}\n```", "error": null}
+{"meal_id": "TEST-0282", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 42}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0283", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked seasoned chicken\": 187}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0284", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 70, \"crunchy peanut butter\": 40, \"butter\": 15, \"strawberry jam\": 25}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0285", "source": "january", "text": "```json\n{\"ingredients\": {\"egg noodles\": 104}, \"protein_g\": 6.0}\n```", "error": null}
+{"meal_id": "TEST-0286", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"strawberry yogurt\": 160,\n    \"muesli\": 45,\n    \"banana\": 80\n  },\n  \"protein_g\": 13\n}\n```", "error": null}
+{"meal_id": "TEST-0287", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 179}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0288", "source": "january", "text": "```json\n{\"ingredients\": {\"grits\": 180, \"butter\": 14, \"cheese stick\": 28}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0290", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 40, \"milk\": 120, \"chia seeds\": 10}, \"protein_g\": 9.4}\n```", "error": null}
+{"meal_id": "TEST-0291", "source": "january", "text": "```json\n{\"ingredients\": {\"yellow rice\": 185, \"chicken\": 100, \"beef stew\": 90}, \"protein_g\": 62}\n```", "error": null}
+{"meal_id": "TEST-0293", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet bread\": 80, \"almond flakes\": 5, \"cranberry\": 5}, \"protein_g\": 9.2}\n```", "error": null}
+{"meal_id": "TEST-0292", "source": "january", "text": "```json\n{\"ingredients\": {\"blueberries\": 25, \"yogurt\": 138}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0289", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"tagliatelle pasta\": 170,\n    \"chicken breast\": 90,\n    \"mushrooms\": 40,\n    \"cream sauce\": 34\n  },\n  \"protein_g\": 38\n}\n```", "error": null}
+{"meal_id": "TEST-0294", "source": "january", "text": "```json\n{\"ingredients\": {\"chicken\": 110, \"rice\": 80, \"bok choy\": 70, \"pineapple\": 25, \"cherry tomatoes\": 15}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0295", "source": "january", "text": "```json\n{\"ingredients\": {\"noodles\": 136, \"beef\": 30}, \"protein_g\": 11}\n```", "error": null}
+{"meal_id": "TEST-0296", "source": "january", "text": "```json\n{\"ingredients\": {\"quinoa\": 120, \"blueberries\": 45, \"banana\": 40, \"yogurt\": 80, \"honey\": 15}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0297", "source": "january", "text": "```json\n{\"ingredients\": {\"quinoa\": 350, \"corn\": 120, \"bean sprouts\": 150, \"cucumber\": 148}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0299", "source": "january", "text": "```json\n{\"ingredients\": {\"flour\": 39}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0300", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 60, \"fried eggs\": 110, \"cheese\": 25, \"butter\": 15}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0301", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 120}, \"protein_g\": 0.3}\n```", "error": null}
+{"meal_id": "TEST-0302", "source": "january", "text": "```json\n{\"ingredients\": {\"wheat bread\": 55, \"cheese\": 15}, \"protein_g\": 9.3}\n```", "error": null}
+{"meal_id": "TEST-0298", "source": "january", "text": "```json\n{\"ingredients\": {\"everything bagel\": 110, \"hummus\": 35, \"roasted red peppers\": 45, \"grilled zucchini\": 40, \"arugula\": 14}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0303", "source": "january", "text": "```json\n{\"ingredients\": {\"barley\": 150, \"prosciutto\": 15}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0304", "source": "january", "text": "```json\n{\"ingredients\": {\"almonds\": 14, \"blueberries\": 24, \"dried mango\": 23}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0305", "source": "january", "text": "```json\n{\"ingredients\": {\"grated carrots\": 100, \"grated yellow carrots\": 37}, \"protein_g\": 1.2}\n```", "error": null}
+{"meal_id": "TEST-0307", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 109}, \"protein_g\": 9.8}\n```", "error": null}
+{"meal_id": "TEST-0308", "source": "january", "text": "```json\n{\"ingredients\": {\"beef steak\": 115, \"scalloped potatoes\": 127}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0306", "source": "january", "text": "```json\n{\"ingredients\": {\"lambs lettuce\": 50, \"cherry tomatoes\": 47}, \"protein_g\": 2.2}\n```", "error": null}
+{"meal_id": "TEST-0309", "source": "january", "text": "```json\n{\"ingredients\": {\"Shredded pickled beetroot\": 165, \"Multiseed brown bread\": 130, \"Tofu / plant-based protein filling\": 100, \"Spread / mayonnaise\": 52}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0310", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 70, \"peas\": 10, \"mushrooms\": 8, \"bell pepper\": 5, \"meat\": 2}, \"protein_g\": 5.0}\n```", "error": null}
+{"meal_id": "TEST-0312", "source": "january", "text": "```json\n{\"ingredients\": {\"pitta bread\": 60, \"fried egg\": 55, \"ham\": 40}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0311", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 38}, \"protein_g\": 0.1}\n```", "error": null}
+{"meal_id": "TEST-0313", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 150, \"carrots\": 90, \"ground meat\": 100, \"mushrooms\": 60, \"gravy sauce\": 50}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0314", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 80, \"protein powder\": 60, \"seeds\": 29}, \"protein_g\": 65}\n```", "error": null}
+{"meal_id": "TEST-0315", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 38, \"butter\": 15}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0317", "source": "january", "text": "```json\n{\"ingredients\": {\"grapefruit\": 105, \"egg\": 100, \"pita bread\": 110, \"mayonnaise\": 22}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0316", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 200, \"cucumber\": 120, \"parsley\": 47}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0318", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked chicken breast\": 130, \"lamb's lettuce\": 70, \"cherry tomatoes\": 90, \"onion\": 53}, \"protein_g\": 43}\n```", "error": null}
+{"meal_id": "TEST-0319", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet brioche dough\": 80, \"pearl sugar\": 5, \"raisins\": 2}, \"protein_g\": 7.4}\n```", "error": null}
+{"meal_id": "TEST-0320", "source": "january", "text": "```json\n{\"ingredients\": {\"blueberry\": 5, \"pineapple\": 30, \"jackfruit\": 11}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0321", "source": "january", "text": "```json\n{\"ingredients\": {\"yogurt\": 150}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0322", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked sushi rice\": 192, \"raw salmon\": 60, \"soy sauce/sauce\": 15, \"seaweed/sesame\": 5}, \"protein_g\": 16}\n```", "error": null}
+{"meal_id": "TEST-0323", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 65, \"apple pie\": 105, \"apple sauce\": 40}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0324", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked fusilli pasta\": 143}, \"protein_g\": 7.3}\n```", "error": null}
+{"meal_id": "TEST-0325", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 50, \"sweet potato\": 100, \"avocado\": 80, \"feta cheese\": 30, \"pomegranate seeds\": 20, \"nuts\": 15, \"dressing\": 40}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0326", "source": "january", "text": "```json\n{\"ingredients\": {\"pear\": 110}, \"protein_g\": 0.4}\n```", "error": null}
+{"meal_id": "TEST-0327", "source": "january", "text": "```json\n{\"ingredients\": {\"chickpeas\": 150, \"beets\": 100, \"yogurt\": 60, \"olive oil\": 10}, \"protein_g\": 13.5}\n```", "error": null}
+{"meal_id": "TEST-0328", "source": "january", "text": "```json\n{\"ingredients\": {\"pizza crust\": 220, \"tomato sauce\": 80, \"mozzarella cheese\": 100, \"ham\": 90}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0329", "source": "january", "text": "```json\n{\"ingredients\": {\"pumpkin soup\": 350, \"tofu\": 80, \"parsley\": 5}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0330", "source": "january", "text": "```json\n{\"ingredients\": {\"lamb's lettuce\": 30, \"apple\": 32, \"orange\": 25}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0331", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 50, \"yogurt\": 179}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0332", "source": "january", "text": "```json\n{\"ingredients\": {\"greek yogurt\": 126}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0333", "source": "january", "text": "```json\n{\"ingredients\": {\"meatballs\": 180, \"bulgur\": 130, \"zucchini\": 110, \"bell pepper\": 80}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0334", "source": "january", "text": "```json\n{\"ingredients\": {\"persimmon\": 150, \"yogurt\": 100, \"chia seeds\": 10}, \"protein_g\": 12.5}\n```", "error": null}
+{"meal_id": "TEST-0335", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 32, \"butter\": 18, \"whole grain mustard\": 4}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0337", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 160, \"beetroot\": 240, \"chickpeas\": 100, \"parsley\": 20, \"arugula\": 30}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0336", "source": "january", "text": "```json\n{\"ingredients\": {\"crispbread\": 24, \"cream cheese\": 16, \"jam\": 16, \"hummus\": 32}, \"protein_g\": 6}\n```", "error": null}
+{"meal_id": "TEST-0339", "source": "january", "text": "```json\n{\"ingredients\": {\"ravioli\": 144}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0340", "source": "january", "text": "```json\n{\"ingredients\": {\"orange\": 230, \"apple\": 85, \"banana\": 45}, \"protein_g\": 3.1}\n```", "error": null}
+{"meal_id": "TEST-0341", "source": "january", "text": "```json\n{\"ingredients\": {\"falafel\": 30}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0338", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"chicken stir-fry\": 200,\n    \"rice with vegetables\": 140,\n    \"container\": 29\n  },\n  \"protein_g\": 52\n}\n```", "error": null}
+{"meal_id": "TEST-0342", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 40}, \"protein_g\": 0.4}\n```", "error": null}
+{"meal_id": "TEST-0343", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 44}, \"protein_g\": 6.0}\n```", "error": null}
+{"meal_id": "TEST-0344", "source": "january", "text": "```json\n{\"ingredients\": {\"melon\": 23, \"blueberries\": 20, \"raspberries\": 10, \"almonds\": 10, \"paper plate\": 16}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0345", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"beef\": 120,\n    \"carrot\": 80,\n    \"macaroni pasta\": 70,\n    \"broth\": 150\n  },\n  \"protein_g\": 36.5\n}\n```", "error": null}
+{"meal_id": "TEST-0346", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 115, \"vegetables\": 18}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0347", "source": "january", "text": "```json\n{\"ingredients\": {\"Fried chicken pieces\": 170, \"Asian noodles\": 70, \"Steamed broccoli\": 130}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0348", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 75, \"blueberries\": 60, \"oats\": 40, \"yogurt\": 100}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0350", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 34}, \"protein_g\": 4.5}\n```", "error": null}
+{"meal_id": "TEST-0349", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 95, \"flour\": 40, \"butter\": 25, \"sugar\": 20, \"powdered sugar\": 5, \"cinnamon\": 1}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0352", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 248}, \"protein_g\": 6.7}\n```", "error": null}
+{"meal_id": "TEST-0353", "source": "january", "text": "```json\n{\"ingredients\": {\"piadina\": 50, \"sausage\": 35, \"cheese\": 11}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0351", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 170, \"butter or oil\": 24}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0354", "source": "january", "text": "```json\n{\"ingredients\": {\"hard-boiled eggs\": 100, \"cottage cheese\": 40}, \"protein_g\": 17}\n```", "error": null}
+{"meal_id": "TEST-0355", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked chicken thigh with skin\": 148}, \"protein_g\": 38.5}\n```", "error": null}
+{"meal_id": "TEST-0356", "source": "january", "text": "```json\n{\"ingredients\": {\"grapefruit\": 119, \"tortilla\": 100}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0357", "source": "january", "text": "```json\n{\"ingredients\": {\"mango\": 160, \"coconut yogurt\": 160, \"tahini\": 35, \"hemp seeds\": 15, \"bowl\": 49}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0358", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 233}, \"protein_g\": 38.0}\n```", "error": null}
+{"meal_id": "TEST-0359", "source": "january", "text": "```json\n{\"ingredients\": {\"hard-boiled eggs\": 100, \"cream cheese\": 60}, \"protein_g\": 25}\n```", "error": null}
+{"meal_id": "TEST-0360", "source": "january", "text": "```json\n{\"ingredients\": {\"blueberry\": 90}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0361", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 120, \"roasted butternut squash\": 70, \"pomegranate seeds\": 40, \"apple\": 40, \"beluga lentils\": 30, \"parsley\": 10, \"hazelnuts\": 20}, \"protein_g\": 11.5}\n```", "error": null}
+{"meal_id": "TEST-0362", "source": "january", "text": "```json\n{\"ingredients\": {\"steak\": 190, \"french fries\": 85, \"green beans\": 90}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0363", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 50}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0364", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 45, \"canned tomatoes\": 250, \"olive oil\": 5, \"herbs and spices\": 7}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0365", "source": "january", "text": "```json\n{\"ingredients\": {\"vegetable broth\": 140, \"penne pasta\": 50, \"macaroni pasta\": 15, \"barley\": 15, \"carrot\": 10}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0366", "source": "january", "text": "```json\n{\"ingredients\": {\"mixed salad greens\": 150, \"corn on the cob\": 100, \"sausage\": 90, \"tomato\": 40, \"olives\": 37}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0367", "source": "january", "text": "```json\n{\"ingredients\": {\"macaroni\": 200, \"ground beef\": 110, \"applesauce\": 50}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0368", "source": "january", "text": "```json\n{\"ingredients\": {\"spinach\": 70, \"balsamic glaze\": 15, \"sweet potato fries\": 80, \"chicken nuggets\": 120, \"ketchup\": 20, \"mayonnaise\": 20}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0369", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 90, \"mango\": 60, \"rice with soy sauce\": 184}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0370", "source": "january", "text": "```json\n{\"ingredients\": {\"roasted broccoli\": 188}, \"protein_g\": 5.3}\n```", "error": null}
+{"meal_id": "TEST-0371", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 160, \"tofu\": 80, \"spinach\": 30, \"zucchini\": 40, \"feta cheese\": 20, \"olive oil\": 5}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0372", "source": "january", "text": "```json\n{\"ingredients\": {\"iceberg lettuce\": 94, \"sweet corn\": 110, \"cucumber\": 110}, \"protein_g\": 6.7}\n```", "error": null}
+{"meal_id": "TEST-0373", "source": "january", "text": "```json\n{\"ingredients\": {\"lambs lettuce\": 23}, \"protein_g\": 0.4}\n```", "error": null}
+{"meal_id": "TEST-0374", "source": "january", "text": "```json\n{\"ingredients\": {\"chickpeas\": 250, \"shredded beets\": 150, \"yogurt\": 175, \"spices\": 10}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0375", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"kale\": 90,\n    \"butternut squash\": 90,\n    \"lentils\": 50,\n    \"nuts\": 30\n  },\n  \"protein_g\": 18\n}\n```", "error": null}
+{"meal_id": "TEST-0376", "source": "january", "text": "```json\n{\"ingredients\": {\"pear\": 85, \"yogurt or milk\": 190, \"peanut butter\": 30, \"cinnamon\": 5}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0377", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked chicken breast\": 222}, \"protein_g\": 69}\n```", "error": null}
+{"meal_id": "TEST-0378", "source": "january", "text": "```json\n{\"ingredients\": {\"baked sweet potato\": 163}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0379", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 160, \"broccoli\": 100, \"white beans\": 70, \"onions\": 90, \"sauce\": 48}, \"protein_g\": 34}\n```", "error": null}
+{"meal_id": "TEST-0380", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 67, \"fried egg\": 78, \"butter\": 12}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0381", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 120, \"orzo\": 180, \"shredded cabbage and carrots\": 110, \"sliced mushrooms\": 40}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0382", "source": "january", "text": "```json\n{\"ingredients\": {\"seedy pretzel roll\": 128}, \"protein_g\": 11.5}\n```", "error": null}
+{"meal_id": "TEST-0384", "source": "january", "text": "```json\n{\"ingredients\": {\"ravioli\": 172}, \"protein_g\": 22.4}\n```", "error": null}
+{"meal_id": "TEST-0385", "source": "january", "text": "```json\n{\"ingredients\": {\"salmon\": 70, \"mango\": 50, \"avocado\": 40, \"edamame\": 60, \"seaweed salad\": 30, \"pickled ginger\": 20, \"rice\": 100}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0383", "source": "january", "text": "```json\n{\"ingredients\": {\"banana\": 103}, \"protein_g\": 1.1}\n```", "error": null}
+{"meal_id": "TEST-0386", "source": "january", "text": "```json\n{\"ingredients\": {\"grated beetroot\": 230, \"chickpeas\": 150, \"arugula\": 103}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0387", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 35, \"crushed flax seeds\": 23}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0388", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 120}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0389", "source": "january", "text": "```json\n{\"ingredients\": {\"protein powder\": 25, \"corn grits\": 25, \"chia seeds\": 11}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0390", "source": "january", "text": "```json\n{\"ingredients\": {\"mini pretzels\": 60, \"cream cheese\": 65, \"strawberry jam\": 30}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0391", "source": "january", "text": "```json\n{\"ingredients\": {\"tofu\": 160, \"beetroot\": 180, \"hummus\": 50, \"parsley\": 20, \"chickpeas\": 60, \"arugula\": 15}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0393", "source": "january", "text": "```json\n{\"ingredients\": {\"brown bread\": 87, \"cream cheese\": 45, \"parsley\": 5}, \"protein_g\": 9.4}\n```", "error": null}
+{"meal_id": "TEST-0395", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"butter\": 15, \"jam\": 15, \"pear\": 50}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0394", "source": "january", "text": "```json\n{\"ingredients\": {\"fresh pineapple\": 30, \"dried mango\": 15, \"almonds\": 25}, \"protein_g\": 6}\n```", "error": null}
+{"meal_id": "TEST-0396", "source": "january", "text": "```json\n{\"ingredients\": {\"melon\": 95, \"grapes\": 10}, \"protein_g\": 1.0}\n```", "error": null}
+{"meal_id": "TEST-0392", "source": "january", "text": "```json\n{\"ingredients\": {\"orzo pasta\": 85, \"mushrooms\": 35, \"bell pepper\": 10, \"oil/butter\": 6}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0398", "source": "january", "text": "```json\n{\"ingredients\": {\"red lentils\": 110, \"vegetable broth\": 200, \"olive oil\": 10, \"onion\": 30, \"garlic\": 5, \"tomato paste\": 6}, \"protein_g\": 11}\n```", "error": null}
+{"meal_id": "TEST-0399", "source": "january", "text": "```json\n{\"ingredients\": {\"meatballs\": 115, \"zucchini\": 80, \"bell pepper\": 64}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0400", "source": "january", "text": "```json\n{\"ingredients\": {\"rice noodles\": 140, \"carrots\": 45, \"green bell pepper\": 30, \"green peas\": 35, \"red onion\": 15, \"vegetable oil\": 10, \"soy sauce\": 15}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0401", "source": "january", "text": "```json\n{\"ingredients\": {\"buttered bread\": 40, \"pumpkin soup\": 300}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0402", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 178, \"soft pretzel\": 105}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0403", "source": "january", "text": "```json\n{\"ingredients\": {\"dried mango\": 17}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0404", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 180, \"soy sauce and seasoning sauce\": 35}, \"protein_g\": 5}\n```", "error": null}
+{"meal_id": "TEST-0405", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 45, \"walnuts\": 15}, \"protein_g\": 6.3}\n```", "error": null}
+{"meal_id": "TEST-0406", "source": "january", "text": "```json\n{\"ingredients\": {\"kanelbulle\": 150}, \"protein_g\": 11.0}\n```", "error": null}
+{"meal_id": "TEST-0407", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 189}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0397", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 105, \"protein powder\": 40, \"chia seeds\": 20}, \"protein_g\": 36}\n```", "error": null}
+{"meal_id": "TEST-0408", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"oats\": 45,\n    \"protein powder\": 20,\n    \"peanut butter\": 10,\n    \"chia seeds\": 3\n  },\n  \"protein_g\": 31\n}\n```", "error": null}
+{"meal_id": "TEST-0409", "source": "january", "text": "```json\n{\"ingredients\": {\"Mashed potatoes\": 242}, \"protein_g\": 4.8}\n```", "error": null}
+{"meal_id": "TEST-0410", "source": "january", "text": "```json\n{\"ingredients\": {\"walnut bread\": 25}, \"protein_g\": 2.5}\n```", "error": null}
+{"meal_id": "TEST-0411", "source": "january", "text": "```json\n{\"ingredients\": {\"pumpkin soup\": 529}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0412", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 140, \"cheese\": 22}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0413", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 79}, \"protein_g\": 7.1}\n```", "error": null}
+{"meal_id": "TEST-0414", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 70, \"butter\": 15, \"strawberry jam\": 30}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0415", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 140, \"cooked chicken breast\": 100, \"carrots\": 45, \"cucumber\": 40}, \"protein_g\": 38}\n```", "error": null}
+{"meal_id": "TEST-0417", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 74}, \"protein_g\": 3.1}\n```", "error": null}
+{"meal_id": "TEST-0418", "source": "january", "text": "```json\n{\"ingredients\": {\"grated carrots\": 120, \"grated celeriac\": 80, \"yogurt dressing\": 45}, \"protein_g\": 4}\n```", "error": null}
+{"meal_id": "TEST-0416", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked fettuccine pasta\": 210}, \"protein_g\": 11}\n```", "error": null}
+{"meal_id": "TEST-0420", "source": "january", "text": "```json\n{\"ingredients\": {\"pork\": 140, \"fried rice\": 250}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0421", "source": "january", "text": "```json\n{\"ingredients\": {\"rye crispbread\": 42}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0422", "source": "january", "text": "```json\n{\"ingredients\": {\"almonds\": 14}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0419", "source": "january", "text": "```json\n{\"ingredients\": {\"mini bread rolls\": 120, \"butter\": 25, \"jam\": 35, \"yogurt\": 150}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0423", "source": "january", "text": "```json\n{\"ingredients\": {\"kiwi\": 85}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0424", "source": "january", "text": "```json\n{\"ingredients\": {\"yogurt\": 105, \"seeds and grains\": 50, \"peanut butter\": 10}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0425", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 104, \"carrots\": 20}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0426", "source": "january", "text": "```json\n{\"ingredients\": {\"Cooked brown rice\": 115, \"Pomegranate seeds\": 26}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0427", "source": "january", "text": "```json\n{\"ingredients\": {\"grated carrots\": 104, \"grated yellow squash\": 30}, \"protein_g\": 1.2}\n```", "error": null}
+{"meal_id": "TEST-0428", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 64}, \"protein_g\": 6}\n```", "error": null}
+{"meal_id": "TEST-0429", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked white rice\": 217}, \"protein_g\": 4.8}\n```", "error": null}
+{"meal_id": "TEST-0430", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta (spaghetti)\": 130, \"chicken breast\": 70, \"carrots\": 50, \"parmesan cheese\": 10}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0431", "source": "january", "text": "```json\n{\"ingredients\": {\"gnocchi\": 145}, \"protein_g\": 7.3}\n```", "error": null}
+{"meal_id": "TEST-0432", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 95, \"protein powder\": 45, \"chia seeds\": 15, \"hemp seeds\": 12}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0433", "source": "january", "text": "```json\n{\"ingredients\": {\"Cooked brown/red rice\": 136}, \"protein_g\": 3.4}\n```", "error": null}
+{"meal_id": "TEST-0434", "source": "january", "text": "```json\n{\"ingredients\": {\"lentils\": 150, \"cucumber\": 80, \"sweet corn\": 50, \"lettuce\": 100, \"parsley\": 52}, \"protein_g\": 20.0}\n```", "error": null}
+{"meal_id": "TEST-0435", "source": "january", "text": "```json\n{\"ingredients\": {\"pumpkin soup\": 584, \"tofu\": 80}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0436", "source": "january", "text": "```json\n{\"ingredients\": {\"toast\": 51}, \"protein_g\": 5.1}\n```", "error": null}
+{"meal_id": "TEST-0437", "source": "january", "text": "```json\n{\"ingredients\": {\"Carrots\": 95, \"Cucumber\": 90, \"Mixed salad greens\": 44}, \"protein_g\": 3}\n```", "error": null}
+{"meal_id": "TEST-0438", "source": "january", "text": "```json\n{\"ingredients\": {\"chocolate\": 23}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0440", "source": "january", "text": "```json\n{\"ingredients\": {\"red kidney beans\": 80, \"lentils\": 120, \"corn\": 50, \"sweet potato\": 110, \"crushed tomatoes\": 97}, \"protein_g\": 20}\n```", "error": null}
+{"meal_id": "TEST-0441", "source": "january", "text": "```json\n{\"ingredients\": {\"tomatoes\": 150, \"carrots\": 80, \"cucumber\": 100, \"mixed seeds\": 30, \"spices\": 5}, \"protein_g\": 6.5}\n```", "error": null}
+{"meal_id": "TEST-0439", "source": "january", "text": "```json\n{\"ingredients\": {\"turkish flatbread (pide)\": 79}, \"protein_g\": 6.7}\n```", "error": null}
+{"meal_id": "TEST-0442", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 105, \"butter\": 20, \"chocolate sprinkles\": 7}, \"protein_g\": 9.3}\n```", "error": null}
+{"meal_id": "TEST-0443", "source": "january", "text": "```json\n{\"ingredients\": {\"arugula\": 50, \"corn\": 71}, \"protein_g\": 3.7}\n```", "error": null}
+{"meal_id": "TEST-0444", "source": "january", "text": "```json\n{\"ingredients\": {\"persimmon\": 250, \"chia seeds\": 15, \"porridge\": 66}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0445", "source": "january", "text": "```json\n{\"ingredients\": {\"grated beetroot\": 310, \"chickpeas\": 100, \"parsley\": 70, \"arugula\": 20}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0446", "source": "january", "text": "```json\n{\"ingredients\": {\"croissant\": 40, \"fried egg\": 60, \"chorizo\": 26}, \"protein_g\": 17}\n```", "error": null}
+{"meal_id": "TEST-0447", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 32, \"butter\": 16}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0449", "source": "january", "text": "```json\n{\"ingredients\": {\"risotto\": 270}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0451", "source": "january", "text": "```json\n{\"ingredients\": {\"corn\": 125, \"bean sprouts\": 100, \"cucumber\": 115, \"lettuce\": 125, \"cabbage\": 100}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0448", "source": "january", "text": "```json\n{\"ingredients\": {\"toast\": 50, \"butter\": 15, \"berry jam\": 30, \"apple\": 120}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0450", "source": "january", "text": "```json\n{\"ingredients\": {\"grapefruit\": 149}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0452", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 40, \"cream cheese\": 25, \"cheese\": 30}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0453", "source": "january", "text": "```json\n{\"ingredients\": {\"orange\": 72, \"apple\": 70}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0455", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 50, \"milk\": 100, \"banana\": 40, \"greek yogurt\": 41}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0456", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 62}, \"protein_g\": 10.7}\n```", "error": null}
+{"meal_id": "TEST-0458", "source": "january", "text": "```json\n{\"ingredients\": {\"tomatoes\": 120, \"cucumbers\": 90, \"carrots\": 50, \"mixed seeds\": 30}, \"protein_g\": 9}\n```", "error": null}
+{"meal_id": "TEST-0454", "source": "january", "text": "```json\n{\"ingredients\": {\"yellow rice\": 180, \"carrots\": 130, \"chicken\": 110, \"beef\": 100, \"salad\": 70}, \"protein_g\": 62}\n```", "error": null}
+{"meal_id": "TEST-0459", "source": "january", "text": "```json\n{\"ingredients\": {\"brown rice\": 140, \"salmon\": 80, \"mango\": 85, \"seaweed salad\": 50, \"pickled ginger\": 40, \"sauce\": 20}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0461", "source": "january", "text": "```json\n{\"ingredients\": {\"Greek yogurt\": 120, \"Blueberries\": 50, \"Banana\": 50}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0460", "source": "january", "text": "```json\n{\"ingredients\": {\"white rice\": 150, \"curry sauce\": 100, \"tofu\": 40, \"sweet potato\": 50, \"broccoli\": 25, \"fried egg\": 60}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0462", "source": "january", "text": "```json\n{\"ingredients\": {\"chocolate granola\": 69}, \"protein_g\": 6.9}\n```", "error": null}
+{"meal_id": "TEST-0457", "source": "january", "text": "```json\n{\"ingredients\": {\"red rice\": 220, \"tofu\": 80, \"carrots\": 50, \"cabbage\": 60, \"red bell pepper\": 30, \"coconut curry sauce\": 105}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0464", "source": "january", "text": "```json\n{\"ingredients\": {\"broccoli\": 146}, \"protein_g\": 4.1}\n```", "error": null}
+{"meal_id": "TEST-0465", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 35, \"chia seeds\": 30, \"protein powder\": 20, \"peanut butter\": 22, \"pear\": 70}, \"protein_g\": 35}\n```", "error": null}
+{"meal_id": "TEST-0463", "source": "january", "text": "```json\n{\"ingredients\": {\"pomegranate seeds\": 25, \"brown rice\": 180, \"fesenjan (chicken walnut stew)\": 220}, \"protein_g\": 48}\n```", "error": null}
+{"meal_id": "TEST-0466", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 118, \"ground beef\": 70}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0467", "source": "january", "text": "```json\n{\"ingredients\": {\"cheese-topped ham and cheese croissant\": 110}, \"protein_g\": 14.5}\n```", "error": null}
+{"meal_id": "TEST-0468", "source": "january", "text": "```json\n{\"ingredients\": {\"noodles\": 95, \"carrots\": 50, \"broccoli\": 46}, \"protein_g\": 6.8}\n```", "error": null}
+{"meal_id": "TEST-0469", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 60, \"butter\": 12}, \"protein_g\": 6.0}\n```", "error": null}
+{"meal_id": "TEST-0470", "source": "january", "text": "```json\n{\"ingredients\": {\"romaine lettuce\": 120, \"carrots\": 40, \"mozzarella cheese\": 30, \"cooked beef\": 50, \"olive oil\": 10}, \"protein_g\": 21}\n```", "error": null}
+{"meal_id": "TEST-0471", "source": "january", "text": "```json\n{\"ingredients\": {\"carrot\": 95, \"apple\": 65, \"lemon\": 11}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0473", "source": "january", "text": "```json\n{\"ingredients\": {\"arborio rice\": 150, \"mushrooms\": 50, \"broth/liquid\": 50, \"butter/parmesan\": 15}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0472", "source": "january", "text": "```json\n{\"ingredients\": {\"hard boiled egg\": 107}, \"protein_g\": 13.9}\n```", "error": null}
+{"meal_id": "TEST-0475", "source": "january", "text": "```json\n{\"ingredients\": {\"pita bread\": 70, \"prosciutto\": 30, \"fried eggs\": 100, \"kimchi\": 40}, \"protein_g\": 31}\n```", "error": null}
+{"meal_id": "TEST-0474", "source": "january", "text": "```json\n{\"ingredients\": {\"broccoli\": 95, \"beans\": 90, \"potato\": 75, \"sauce\": 58}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0477", "source": "january", "text": "```json\n{\"ingredients\": {\"rice\": 180, \"tofu\": 60, \"sweet potato\": 90, \"carrot\": 40, \"broccoli\": 45, \"curry sauce\": 123}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0476", "source": "january", "text": "```json\n{\"ingredients\": {\"mini pretzel rolls\": 105, \"cream cheese\": 40}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0478", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked linguine pasta\": 238}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0479", "source": "january", "text": "```json\n{\"ingredients\": {\"fresh pineapple\": 35, \"dried mango\": 23}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0481", "source": "january", "text": "```json\n{\"ingredients\": {\"pasta\": 150, \"broccoli\": 50, \"carrots\": 80}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0480", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 93, \"protein powder\": 70}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0482", "source": "january", "text": "```json\n{\"ingredients\": {\"Bavarian white sausage\": 90, \"whole grain bread\": 81}, \"protein_g\": 26}\n```", "error": null}
+{"meal_id": "TEST-0484", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked fettuccine pasta\": 131}, \"protein_g\": 6.0}\n```", "error": null}
+{"meal_id": "TEST-0485", "source": "january", "text": "```json\n{\"ingredients\": {\"pide bread\": 77, \"butter\": 16}, \"protein_g\": 7.4}\n```", "error": null}
+{"meal_id": "TEST-0483", "source": "january", "text": "```json\n{\"ingredients\": {\"bread\": 50}, \"protein_g\": 4.5}\n```", "error": null}
+{"meal_id": "TEST-0486", "source": "january", "text": "```json\n{\"ingredients\": {\"green beans sprout\": 65, \"beluga lentil\": 100, \"lettuce\": 45, \"cucumber\": 35}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0487", "source": "january", "text": "```json\n{\"ingredients\": {\"effervescent tablet solution\": 237}, \"protein_g\": 0}\n```", "error": null}
+{"meal_id": "TEST-0488", "source": "january", "text": "```json\n{\"ingredients\": {\"rye flour\": 15.0, \"whole grain wheat flour\": 10.0, \"onion flakes\": 2.0}, \"protein_g\": 3.2}\n```", "error": null}
+{"meal_id": "TEST-0489", "source": "january", "text": "```json\n{\"ingredients\": {\"beef tenderloin steak\": 160, \"scalloped potatoes\": 200, \"broccoli\": 50}, \"protein_g\": 52}\n```", "error": null}
+{"meal_id": "TEST-0490", "source": "january", "text": "```json\n{\"ingredients\": {\"paella rice\": 102, \"chicken and meat strips\": 50, \"vegetables peas and mushrooms\": 30}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0491", "source": "january", "text": "```json\n{\"ingredients\": {\"green beans\": 81}, \"protein_g\": 1.5}\n```", "error": null}
+{"meal_id": "TEST-0492", "source": "january", "text": "```json\n{\n  \"ingredients\": {\n    \"crispbread\": 40,\n    \"hummus\": 25,\n    \"butter\": 15,\n    \"strawberry jam\": 20,\n    \"fried eggs\": 100\n  },\n  \"protein_g\": 19\n}\n```", "error": null}
+{"meal_id": "TEST-0493", "source": "january", "text": "```json\n{\"ingredients\": {\"lamb's lettuce\": 57, \"cherry tomatoes\": 45}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0494", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 45, \"hemp seeds\": 12, \"chia seeds\": 8, \"flax seeds\": 3}, \"protein_g\": 14}\n```", "error": null}
+{"meal_id": "TEST-0495", "source": "january", "text": "```json\n{\"ingredients\": {\"kale\": 90, \"roasted peanuts\": 38}, \"protein_g\": 13}\n```", "error": null}
+{"meal_id": "TEST-0496", "source": "january", "text": "```json\n{\"ingredients\": {\"arugula\": 50, \"chickpeas\": 160, \"corn\": 50}, \"protein_g\": 15}\n```", "error": null}
+{"meal_id": "TEST-0497", "source": "january", "text": "```json\n{\"ingredients\": {\"lamb's lettuce\": 28}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0498", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 100, \"apple\": 40, \"milk\": 100, \"flaxseeds\": 15}, \"protein_g\": 9.5}\n```", "error": null}
+{"meal_id": "TEST-0499", "source": "january", "text": "```json\n{\"ingredients\": {\"oats\": 40, \"milk\": 100, \"apple\": 30, \"flax seeds\": 10}, \"protein_g\": 8.5}\n```", "error": null}
+{"meal_id": "TEST-0501", "source": "january", "text": "```json\n{\"ingredients\": {\"arborio rice\": 180, \"vegetable or chicken broth\": 250, \"mushrooms\": 80, \"parmesan cheese\": 25, \"butter\": 15, \"olive oil\": 10, \"onion\": 30, \"garlic\": 5, \"fresh parsley\": 3}, \"protein_g\": 18}\n```", "error": null}
+{"meal_id": "TEST-0502", "source": "january", "text": "```json\n{\"ingredients\": {\"butternut squash\": 44}, \"protein_g\": 0.4}\n```", "error": null}
+{"meal_id": "TEST-0500", "source": "january", "text": "```json\n{\"ingredients\": {\"sourdough bread\": 92, \"butter\": 12}, \"protein_g\": 8}\n```", "error": null}
+{"meal_id": "TEST-0503", "source": "january", "text": "```json\n{\"ingredients\": {\"sweet potato\": 250, \"tofu scramble\": 120, \"zucchini\": 50, \"feta cheese\": 40}, \"protein_g\": 32}\n```", "error": null}
+{"meal_id": "TEST-0504", "source": "january", "text": "```json\n{\"ingredients\": {\"tortellini\": 244}, \"protein_g\": 31.7}\n```", "error": null}
+{"meal_id": "TEST-0505", "source": "january", "text": "```json\n{\"ingredients\": {\"mixed salad greens (lettuce, radicchio, carrots)\": 65}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0507", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 112}, \"protein_g\": 0.3}\n```", "error": null}
+{"meal_id": "TEST-0508", "source": "january", "text": "```json\n{\"ingredients\": {\"penne pasta\": 178, \"mozzarella cheese\": 28}, \"protein_g\": 24}\n```", "error": null}
+{"meal_id": "TEST-0506", "source": "january", "text": "```json\n{\"ingredients\": {\"biscuit\": 120.0, \"powdered sugar\": 10.0}, \"protein_g\": 8.5}\n```", "error": null}
+{"meal_id": "TEST-0509", "source": "january", "text": "```json\n{\"ingredients\": {\"pea soup\": 550, \"brussels sprouts\": 55, \"melted cheese\": 104}, \"protein_g\": 62}\n```", "error": null}
+{"meal_id": "TEST-0510", "source": "january", "text": "```json\n{\"ingredients\": {\"multigrain bread\": 70, \"crunchy peanut butter\": 30}, \"protein_g\": 19}\n```", "error": null}
+{"meal_id": "TEST-0511", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 35}, \"protein_g\": 0.2}\n```", "error": null}
+{"meal_id": "TEST-0512", "source": "january", "text": "```json\n{\"ingredients\": {\"pineapple\": 80, \"tajin seasoning\": 1}, \"protein_g\": 0.4}\n```", "error": null}
+{"meal_id": "TEST-0513", "source": "january", "text": "```json\n{\"ingredients\": {\"cucumber\": 353}, \"protein_g\": 2.1}\n```", "error": null}
+{"meal_id": "TEST-0514", "source": "january", "text": "```json\n{\"ingredients\": {\"blueberry\": 2, \"pineapple\": 38}, \"protein_g\": 0.3}\n```", "error": null}
+{"meal_id": "TEST-0515", "source": "january", "text": "```json\n{\"ingredients\": {\"rolled oats\": 54}, \"protein_g\": 7.3}\n```", "error": null}
+{"meal_id": "TEST-0516", "source": "january", "text": "```json\n{\"ingredients\": {\"apple\": 180}, \"protein_g\": 0.5}\n```", "error": null}
+{"meal_id": "TEST-0517", "source": "january", "text": "```json\n{\"ingredients\": {\"mayonnaise\": 161}, \"protein_g\": 2}\n```", "error": null}
+{"meal_id": "TEST-0518", "source": "january", "text": "```json\n{\"ingredients\": {\"cooked elbow macaroni\": 199}, \"protein_g\": 10.5}\n```", "error": null}
+{"meal_id": "TEST-0519", "source": "january", "text": "```json\n{\"ingredients\": {\"apple pie\": 25}, \"protein_g\": 1}\n```", "error": null}
+{"meal_id": "TEST-0520", "source": "january", "text": "```json\n{\"ingredients\": {\"broccoli\": 85}, \"protein_g\": 2.4}\n```", "error": null}
+{"meal_id": "TEST-0521", "source": "january", "text": "```json\n{\"ingredients\": {\"potatoes\": 120, \"cream sauce\": 32}, \"protein_g\": 3.8}\n```", "error": null}
+{"meal_id": "TEST-0522", "source": "january", "text": "```json\n{\"ingredients\": {\"flatbread with cheese and ham\": 95, \"cooked ground beef\": 25, \"cucumber slices with sesame seeds\": 29}, \"protein_g\": 22}\n```", "error": null}

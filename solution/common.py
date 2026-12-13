@@ -131,8 +131,13 @@ def load_model(name, temperature=0.0, reasoning_effort=None):
     return OpenRouterModel(name, MODELS.get(name, name), temperature, reasoning_effort)
 
 
+CLASS_TEST = os.path.join(PROJECT, "class_test")
+
+
 def image_path(meal_id):
     b = bench()
+    if meal_id.startswith("TEST-"):
+        return os.path.join(CLASS_TEST, "test", "images", meal_id + ".jpg")
     if meal_id.startswith("VAL-"):
         return os.path.join(b.dir, "validation", "images", meal_id + ".jpg")
     return b.image(meal_id)
@@ -143,17 +148,30 @@ def validation_ids():
     return list(pd.read_csv(os.path.join(bench().dir, "validation_template.csv")).meal_id)
 
 
+def test_ids():
+    """The 522 class-test photos (added 09.12), in template order."""
+    import pandas as pd
+    return list(pd.read_csv(os.path.join(CLASS_TEST, "test_template.csv")).meal_id)
+
+
 _sources = None
 
 
 def source_of(meal_id):
-    """'n5k' or 'january'; known for training AND validation meals."""
+    """'n5k' or 'january'; known for training, validation AND class-test meals.
+
+    Class-test photos (home-cooked ScaleSnap meals, groups 1-3) go down the 'january'
+    (everyday home/restaurant photo) path, the closest match in our training data.
+    """
     global _sources
     if _sources is None:
         import pandas as pd
         b = bench()
         v = pd.read_csv(os.path.join(b.dir, "validation_template.csv"))
         _sources = {**dict(zip(b.meals.meal_id, b.meals.source)), **dict(zip(v.meal_id, v.source))}
+        t = os.path.join(CLASS_TEST, "test_template.csv")
+        if os.path.exists(t):
+            _sources.update({m: "january" for m in pd.read_csv(t).meal_id})
     return _sources[meal_id]
 
 
@@ -177,7 +195,7 @@ def render_prompt(template, meal_id):
 def split_ids(split, n=None, seed=0):
     """heldout: local_val_ids (our test set, ~583) | fit: rest of training | val: the 974 leaderboard meals."""
     b = bench()
-    ids = {"heldout": b.heldout_ids, "fit": b.fit_ids, "val": validation_ids()}[split]
+    ids = {"heldout": b.heldout_ids, "fit": b.fit_ids, "val": validation_ids(), "test": test_ids()}[split]
     ids = sorted(ids)
     if n and n < len(ids):
         ids = sorted(random.Random(seed).sample(ids, n))
