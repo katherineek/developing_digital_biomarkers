@@ -69,6 +69,9 @@ DEFAULT = dict(
     extra_min=0.10,                    # ... when the similarity model gives them at least this probability
     thr={"n5k": 0.40, "january": 0.40},  # keep an ingredient when P(correct) ≥ this
     list_weight={"n5k": 0.6, "january": 0.15},  # protein: weight of the lookup on our final Task 1 list
+    ablate=None,                       # report ablations: None, "no_sim" (drop Step 2), "no_gemini" (protein without Gemini)
+    sim_split=True,                    # similarity model: True = fit per photo type; False = fit on all meals;
+                                       # "jan_all" = 'january' fitted on all meals, 'n5k' on n5k only
 )
 
 
@@ -263,14 +266,21 @@ def build(tr, te, cfg=None):
     Ztr, Zte = fingerprints(cfg["blocks"], tr, te)
     nv = len(vocab)
     out_tr, out_te = {}, {}  # per meal: [log weight, protein, has(food 1..V), share(food 1..V)]
-    for src in ("n5k", "january"):  # same model, fitted once per photo type
-        itr = [i for i, m in enumerate(tr) if source_of(m) == src]
-        ite = [i for i, m in enumerate(te) if source_of(m) == src]
-        if not ite:
-            continue
-        loo, pred = similarity_model(Ztr[itr], Zte[ite], Y[itr], width=cfg["width"])
-        out_tr.update({tr[i]: loo[k] for k, i in enumerate(itr)})
-        out_te.update({te[i]: pred[k] for k, i in enumerate(ite)})
+    split = cfg["sim_split"]
+    if split is False:  # one model on all training meals
+        loo, pred = similarity_model(Ztr, Zte, Y, width=cfg["width"])
+        out_tr.update(zip(tr, loo))
+        out_te.update(zip(te, pred))
+    else:
+        for src in ("n5k", "january"):  # same model, fitted once per photo type
+            pool_all = split == "jan_all" and src == "january"
+            itr = [i for i, m in enumerate(tr) if pool_all or source_of(m) == src]
+            ite = [i for i, m in enumerate(te) if source_of(m) == src]
+            if not ite:
+                continue
+            loo, pred = similarity_model(Ztr[itr], Zte[ite], Y[itr], width=cfg["width"])
+            out_tr.update({tr[i]: loo[k] for k, i in enumerate(itr) if source_of(tr[i]) == src})
+            out_te.update({te[i]: pred[k] for k, i in enumerate(ite)})
     # Protein lookup on the similar meals' food mix: sum over foods of share × weight × protein/gram.
     ppg_vocab = np.array([table.per_gram(raw_name[k]) for k in vocab])
 
@@ -334,7 +344,7 @@ def build(tr, te, cfg=None):
                 c["votes"],                                    # how many prompts named it (0-3)
                 *[float(p in c["g"]) for p in prompts],        # which prompts named it
                 np.log1p(c["grams"]), c["share"],              # how big Gemini thinks it is
-                float(o[2 + j]) if j is not None else -1.0,    # do similar meals contain it?
+                float(o[2 + j]) if (j is not None and cfg["ablate"] != "no_sim") else -1.0,  # do similar meals contain it?
                 float(c["group"] != UNMAPPED),
                 float(source_of(m) == "n5k"),
                 len(cl),
@@ -353,6 +363,10 @@ def build(tr, te, cfg=None):
     # One small median-regression per photo type, for weight and for protein. It learns from the
     # similarity model's leave-one-out predictions, so no extra folds are needed.
     def est(m, o):
+        if cfg["ablate"] == "no_sim":
+            return np.array([np.log(gmass[m])]), np.array([lookup[m], guess[m]])
+        if cfg["ablate"] == "no_gemini":
+            return np.array([o[0]]), np.array([o[1], mix_lookup(o)])
         return (np.array([o[0], np.log(gmass[m])]),                       # log weight: similar meals, Gemini
                 np.array([o[1], lookup[m], guess[m], mix_lookup(o)]))
                 # protein: similar meals, lookup on Gemini's list, Gemini's guess, lookup on similar meals' mix
@@ -376,7 +390,7 @@ def build(tr, te, cfg=None):
             pr = clfs[source_of(m)](feats(m, cl, o))
             keep = [i for i in range(len(cl)) if pr[i] >= cfg["thr"][source_of(m)]] or [int(np.argmax(pr))]
             def share(c):  # Gemini's share, averaged with the similar meals' share for common foods
-                if c.get("j") is not None and c["votes"] > 0:
+                if c.get("j") is not None and c["votes"] > 0 and cfg["ablate"] != "no_sim":
                     return 0.5 * c["share"] + 0.5 * max(float(o[2 + nv + c["j"]]), 0.005)
                 return c["share"]
             shares = np.array([share(cl[i]) for i in keep])
@@ -384,7 +398,7 @@ def build(tr, te, cfg=None):
         else:
             ing[m] = {}
         p_model = max(float(P[source_of(m)].predict(xp[None])[0]), 0.0)
-        lw = cfg["list_weight"][source_of(m)]  # mix in the protein lookup on our own final list
+        lw = 0.0 if cfg["ablate"] == "no_gemini" else cfg["list_weight"][source_of(m)]  # mix in the lookup on our final list
         prot[m] = round((1 - lw) * p_model + lw * table.total(ing[m]), 1)
     return ing, prot
 

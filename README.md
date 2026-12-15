@@ -7,7 +7,7 @@ The code in `solution/` expects these folders **next to `solution/`** (same pare
 | Folder | What it is | Used for |
 |---|---|---|
 | `workshop_s10/foodlab/` | the workshop's Python package (model wrappers, data loading, scoring code) | imported by every script (`solution/common.py`) |
-| `workshop_s10/cache/features/qwen.npz` | precomputed image features for the training meals (~120 MB) | `python stack.py` (training the model) |
+| `workshop_s10/cache/features/qwen.npz` | precomputed image features for the training meals (~120 MB) | training the pipelines (`pipeline_simple.py`, `pipeline_v2.py`, `pipeline_v3.py`) |
 | `food_benchmark/` | the benchmark data (`training_meals.csv`, images, `validation_template.csv`, ...) | everything |
 | `starting_kit/` | the official scorer (`score_local.py`) | checking results only |
 
