@@ -13,7 +13,7 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(HERE, "autoresearch"))
+sys.path.insert(0, os.path.join(HERE, "features"))
 
 import pipeline_simple as ps  # noqa: E402
 from common import RUNS, bench, source_of  # noqa: E402

@@ -20,7 +20,7 @@ import pandas as pd
 from sklearn.model_selection import StratifiedKFold
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOL = os.path.dirname(HERE)
+SOL = HERE
 if SOL not in sys.path:
     sys.path.insert(0, SOL)
 
@@ -28,7 +28,7 @@ from common import bench, read_answers, source_of  # noqa: E402
 from foodlab.scoring import Scorer  # noqa: E402
 from post import parse  # noqa: E402
 
-LOG_PATH = os.path.join(HERE, "experiments.jsonl")
+LOG_PATH = os.path.join(HERE, "runs", "cv_log.jsonl")
 
 _SCORER = None
 _FOLDS = None

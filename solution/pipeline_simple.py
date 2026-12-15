@@ -40,7 +40,7 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression, QuantileRegressor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-for p in (HERE, os.path.join(HERE, "autoresearch")):
+for p in (HERE, os.path.join(HERE, "features")):
     if p not in sys.path:
         sys.path.insert(0, p)
 
@@ -59,7 +59,7 @@ BLOCKS = {
     "dino": [("dinov2-b518", ["L09_mean", "L12_cls", "L12_mean"])],
 }
 
-# The few settings (all chosen on 5-fold CV of the 'fit' meals; see SIMPLE_REPORT.md).
+# The few settings (all chosen on 5-fold CV of the 'fit' meals).
 DEFAULT = dict(
     blocks={"qwen": 0.25, "dino": 0.5, "text": 0.25},  # fingerprint blocks and how much each counts
     width=0.5,                         # kernel width (× median distance): smaller = only very similar meals count

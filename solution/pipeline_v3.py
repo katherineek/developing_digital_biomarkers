@@ -61,7 +61,7 @@ from sklearn.preprocessing import StandardScaler
 torch.set_num_threads(min(8, os.cpu_count() or 4))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-AUTO = os.path.join(HERE, "autoresearch")
+AUTO = os.path.join(HERE, "features")
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 if AUTO not in sys.path:

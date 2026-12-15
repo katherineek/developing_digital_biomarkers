@@ -7,8 +7,8 @@ Reuses the exact extraction code used for train/val:
 
 fast_utils.load_backbone_dict merges these *_test.npz files next to the *_val.npz ones.
 
-    python autoresearch/extract_test_features.py dinov2-b518
-    python autoresearch/extract_test_features.py qwenvis
+    python features/extract_test_features.py dinov2-b518
+    python features/extract_test_features.py qwenvis
 """
 import argparse
 import os

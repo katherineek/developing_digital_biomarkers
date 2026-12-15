@@ -1,11 +1,11 @@
-"""Fast, leak-free utilities for autoresearch: cached backbones, shared FoodDB, dual/eigen Ridge."""
+"""Fast, leak-free shared utilities: cached backbones, shared FoodDB, dual/eigen Ridge."""
 import os
 import sys
 
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOL = os.path.dirname(HERE)
+SOL = HERE
 if SOL not in sys.path:
     sys.path.insert(0, SOL)
 

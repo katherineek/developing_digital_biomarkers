@@ -34,3 +34,6 @@ class_data/
 
 
 .DS_Store
+
+# local cross-validation log
+solution/runs/cv_log.jsonl
