@@ -293,7 +293,7 @@ def build(tr, te, cfg=None):
 
     def vocab_index(c):
         if c["norm"] not in vocab_of:
-            j = next((v_idx[x] for x in c["norms"] if x in v_idx), None)
+            j = min((v_idx[x] for x in c["norms"] if x in v_idx), default=None)  # most common match (deterministic)
             if j is None:
                 j = next((v_idx[k] for k in vocab if same_food(c["norm"], k)), None)
             vocab_of[c["norm"]] = j

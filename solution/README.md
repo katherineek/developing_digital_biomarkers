@@ -6,7 +6,7 @@ training meals correct those answers. All three use the same cached Gemini answe
 
 | Pipeline | What it is | Held-back protein MAE (583 meals) |
 |---|---|---|
-| `pipeline_simple.py` | **the pipeline in the report**: 4 steps, one similarity model (kernel ridge), CPU only, ~1.5 min for 5-fold CV | 4.65 g |
+| `pipeline_simple.py` | **the pipeline in the report**: 4 steps, one similarity model (kernel ridge), CPU only, ~1.5 min for 5-fold CV | 4.76 g |
 | `pipeline_v3.py` (`--backbones 2b`) | best-performing version: Qwen3-VL + DINOv2-518 + MiniLM, several kernels, a small neural net | 3.98 g |
 | `pipeline_v2.py` | earlier 4-backbone version (Qwen3-VL, DINOv2, SigLIP, ConvNeXt), multi-stage stacking | 4.27 g |
 
@@ -36,6 +36,7 @@ Python: `../workshop_s10/.venv/Scripts/python.exe` · keys from `../.env` (`OPEN
 | `cv_eval.py`, `fast_utils.py` | folds, official scoring, shared helpers |
 | `common.py`, `post.py` | paths, splits, model client, answer parsing |
 | `prompts/` | the three prompts used (`gepa` = optimised, `workshop_base` = baseline, `v1` = dietitian) |
+| `heldout_report.py` | all held-back numbers of the report (MAE, bias, CCC, Bland-Altman, 20/30 g decision, error by meal type) |
 | `runs/stack_simple_heldout/protein_heldout.csv` | per-meal held-back predictions of the simple pipeline (all report numbers on held-back meals) |
 | `runs/ablation/` | per-meal cross-validation predictions and the ablation summary |
 | `runs/stack_simple_test/`, `runs/stack_final*/` | submitted predictions (validation + class test) |
